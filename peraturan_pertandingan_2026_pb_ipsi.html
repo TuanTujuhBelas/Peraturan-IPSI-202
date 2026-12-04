@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peraturan Pertandingan 2026 — PB IPSI</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .tab-scroll::-webkit-scrollbar { height: 4px; }
+    .tab-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    mark { background-color: #fef08a; color: #0f172a; padding: 0 2px; border-radius: 2px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-slate-900 via-red-950 to-slate-900 text-white shadow-lg border-b border-amber-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-900 font-extrabold text-lg shadow-md shrink-0">
+            IPSI
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-400/30">
+                MUNAS XVI PB IPSI 2026
+              </span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                Berlaku 6 September 2026
+              </span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-white">
+              Peraturan Pertandingan 2026
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">
+              Ringkasan per Kategori &amp; Naskah Lengkap BAB I–V (Pasal 1–20) • No. 50/SJ/PB IPSI/IX/2026
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="btn-open-calc" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs sm:text-sm transition shadow-sm">
+            <i data-lucide="scale" class="w-4 h-4"></i>
+            <span>Cek Kelas &amp; Golongan</span>
+          </button>
+          <button id="btn-jump-naskah" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium text-xs sm:text-sm transition border border-white/15">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+            <span>Semua Pasal</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-slate-950/60 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="main-tabs" class="flex items-center gap-1 overflow-x-auto tab-scroll py-2" role="tablist">
+          <button type="button" data-tab="ringkasan" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="layout-grid" class="w-4 h-4"></i>
+            <span>Ringkasan Kategori</span>
+          </button>
+          <button type="button" data-tab="kelas" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="table-2" class="w-4 h-4"></i>
+            <span>Kelas Berat Badan</span>
+          </button>
+          <button type="button" data-tab="tanding" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="swords" class="w-4 h-4"></i>
+            <span>Tanding &amp; Penilaian</span>
+          </button>
+          <button type="button" data-tab="jurus" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>Kategori Jurus &amp; Senjata</span>
+          </button>
+          <button type="button" data-tab="aparat" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Gelanggang, Aparat &amp; Protes</span>
+          </button>
+          <button type="button" data-tab="naskah" class="tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+            <span>Naskah (Pasal 1–20)</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- Quick Stats Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-medium text-slate-500">Golongan Umur</p>
+        <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-0.5">8 Golongan</p>
+        <p class="text-xs text-slate-500 mt-1">Pra Usia Dini s/d Master 2</p>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-medium text-slate-500">Kategori Utama</p>
+        <p class="text-xl sm:text-2xl font-bold text-red-700 mt-0.5">Tanding &amp; Jurus</p>
+        <p class="text-xs text-slate-500 mt-1">Tunggal, Tunggal Bebas, Ganda, Regu</p>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-medium text-slate-500">Struktur Peraturan</p>
+        <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-0.5">5 BAB • 20 Pasal</p>
+        <p class="text-xs text-slate-500 mt-1">Disempurnakan Rakernas 5 Sep 2026</p>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <p class="text-xs font-medium text-slate-500">Gelanggang Standar</p>
+        <p class="text-xl sm:text-2xl font-bold text-emerald-700 mt-0.5">10 m × 10 m</p>
+        <p class="text-xs text-slate-500 mt-1">Matras 5 cm • Lingkaran Tanding Ø 8 m</p>
+      </div>
+    </section>
+
+    <!-- TAB 1: RINGKASAN KATEGORI -->
+    <section id="panel-ringkasan" class="tab-panel space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Ringkasan Kategori Pertandingan per Golongan Umur</h2>
+            <p class="text-sm text-slate-600">Pilih golongan umur atau jenis kategori untuk melihat aturan kelas, waktu babak, teknik, dan jurus yang dipertandingkan.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="inline-flex rounded-lg bg-slate-100 p-1 border border-slate-200" id="cat-type-filter">
+              <button type="button" data-cattype="all" class="cattype-btn px-3 py-1.5 rounded-md text-xs font-semibold transition">Semua</button>
+              <button type="button" data-cattype="tanding" class="cattype-btn px-3 py-1.5 rounded-md text-xs font-semibold transition">Tanding</button>
+              <button type="button" data-cattype="jurus" class="cattype-btn px-3 py-1.5 rounded-md text-xs font-semibold transition">Jurus</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Age Group Pills -->
+        <div id="age-pills" class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-100"></div>
+      </div>
+
+      <!-- Cards Container -->
+      <div id="ringkasan-cards" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+
+      <!-- Syarat Administrasi Umum (Pasal 2) -->
+      <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5">
+        <h3 class="text-base font-bold text-amber-950 flex items-center gap-2 mb-3">
+          <i data-lucide="clipboard-check" class="w-5 h-5 text-amber-700"></i>
+          Ketentuan Umur, Timbang Badan &amp; Kesehatan (Pasal 2)
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-amber-950">
+          <div class="bg-white/80 rounded-xl p-4 border border-amber-200/80">
+            <h4 class="font-semibold text-amber-900 mb-1.5">Kebenaran &amp; Patokan Umur</h4>
+            <ul class="space-y-1 text-xs text-slate-700 list-disc pl-4">
+              <li>Dibuktikan dengan <strong>Akta Kelahiran / Ijazah / Paspor</strong> asli atau fotokopi legalisasi.</li>
+              <li>Berpedoman pada umur peserta pada <strong>bulan pertandingan dimulai</strong>.</li>
+            </ul>
+          </div>
+          <div class="bg-white/80 rounded-xl p-4 border border-amber-200/80">
+            <h4 class="font-semibold text-amber-900 mb-1.5">Timbang Badan (Khusus Tanding)</h4>
+            <ul class="space-y-1 text-xs text-slate-700 list-disc pl-4">
+              <li><strong>Pra Usia Dini &amp; Usia Dini 1:</strong> Tidak melakukan timbang badan.</li>
+              <li><strong>Usia Dini 2 s/d Master 2:</strong> Wajib timbang badan pagi hari sebelum bertanding (hanya 2×: Penyisihan &amp; Semi Final).</li>
+              <li><strong>Tidak ada toleransi berat badan.</strong> Gagal memenuhi kelas = Diskualifikasi.</li>
+              <li>Pakaian tanding kering tanpa sabuk, pelindung kemaluan &amp; sendi (ruang Putra/Putri terpisah).</li>
+            </ul>
+          </div>
+          <div class="bg-white/80 rounded-xl p-4 border border-amber-200/80">
+            <h4 class="font-semibold text-amber-900 mb-1.5">Surat Keterangan Sehat</h4>
+            <ul class="space-y-1 text-xs text-slate-700 list-disc pl-4">
+              <li>Dari dokter instansi <strong>RS / RS Tipe D / Puskesmas</strong> berwenang (maksimal <strong>1 minggu</strong> sebelum pertandingan).</li>
+              <li><strong>Pesilat Putri Remaja &amp; Dewasa:</strong> Tidak boleh dalam keadaan hamil &amp; wajib mengisi surat pernyataan tidak hamil.</li>
+              <li>Tidak dapat menunjukkan surat sehat sebelum bertanding = <strong>Diskualifikasi</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KELAS BERAT BADAN -->
+    <section id="panel-kelas" class="tab-panel hidden space-y-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Tabel Lengkap Kelas Pertandingan Kategori Tanding</h2>
+            <p class="text-sm text-slate-600">Pasal 3–7: Pembagian kelas berat badan Putra dan Putri per golongan umur.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="weight-filter-input" class="sr-only">Cari berat badan</label>
+            <div class="relative">
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="weight-filter-input" type="number" step="0.5" placeholder="Filter berat (kg)..." class="pl-9 pr-3 py-1.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 w-44" />
+            </div>
+          </div>
+        </div>
+
+        <div id="kelas-group-tabs" class="flex flex-wrap gap-2 mb-4"></div>
+        <div id="kelas-table-container"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: TANDING & PENILAIAN -->
+    <section id="panel-tanding" class="tab-panel hidden space-y-6">
+      <!-- Nilai & Sasaran -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm lg:col-span-2">
+          <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+            <i data-lucide="target" class="w-5 h-5 text-red-700"></i>
+            Nilai Prestasi Teknik &amp; Sasaran Sah (Pasal 9 &amp; Pasal 11)
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3.5">
+              <div class="text-xs font-semibold text-slate-500 uppercase">Nilai 1</div>
+              <div class="text-2xl font-extrabold text-slate-900 mt-0.5">+1 Poin</div>
+              <p class="text-xs text-slate-600 mt-1">Serangan tangan yang masuk sasaran sah, bertenaga, tidak terhalang tangkisan, dan berkaidah. Serangan sejenis beruntun di tempat hanya bernilai 1.</p>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3.5">
+              <div class="text-xs font-semibold text-slate-500 uppercase">Nilai 2</div>
+              <div class="text-2xl font-extrabold text-blue-700 mt-0.5">+2 Poin</div>
+              <p class="text-xs text-slate-600 mt-1">Serangan kaki yang masuk sasaran sah, bertenaga, dan berkaidah. Serangan kaki sejenis beruntun tanpa menyentuh matras hanya bernilai 2.</p>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3.5">
+              <div class="text-xs font-semibold text-slate-500 uppercase">Nilai 3</div>
+              <div class="text-2xl font-extrabold text-red-700 mt-0.5">+3 Poin</div>
+              <p class="text-xs text-slate-600 mt-1">Teknik jatuhan sah (tangkapan, sapuan, ungkitan, kaitan, guntingan) sehingga lutut ke atas (3 titik tumpu) menyentuh matras. Proses tangkapan maks <strong>5 detik</strong>.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5">
+              <h3 class="font-bold text-emerald-900 mb-1">Sasaran Sah &amp; Bernilai</h3>
+              <p class="text-emerald-800">1) Dada &nbsp;•&nbsp; 2) Perut (pusar ke atas) &nbsp;•&nbsp; 3) Rusuk kiri &amp; kanan &nbsp;•&nbsp; 4) Punggung / belakang badan.</p>
+              <p class="text-emerald-700 mt-1 italic">Catatan: Tungkai &amp; lengan dapat dijadikan sasaran serangan antara, tetapi tidak bernilai.</p>
+            </div>
+            <div class="bg-slate-100 border border-slate-200 rounded-xl p-3.5">
+              <h3 class="font-bold text-slate-900 mb-1">Syarat Nilai &amp; Pakaian</h3>
+              <p class="text-slate-700">Seragam hitam standar tanpa garis; logo IPSI dada kanan &amp; daerah dada kiri (maks Ø 10 cm); sponsor lengan kanan (maks Ø 10 cm); hijab hitam untuk Putri Tanding; ganti pakaian robek maks <strong>3 menit</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tahapan Hukuman -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+            <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600"></i>
+            Tahapan &amp; Nilai Hukuman
+          </h2>
+          <div class="space-y-2.5 text-xs">
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+              <div>
+                <div class="font-bold text-slate-900">Pembinaan (1 &amp; 2)</div>
+                <div class="text-slate-500">Pelanggaran ringan (akumulatif)</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-slate-200 text-slate-800 font-bold">0 Poin</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-amber-50 border border-amber-200">
+              <div>
+                <div class="font-bold text-amber-900">Teguran I</div>
+                <div class="text-amber-700">Setelah 2× Pembinaan / Pelanggaran Sedang</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-amber-200 text-amber-950 font-bold">-1 Poin</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-amber-100/70 border border-amber-300">
+              <div>
+                <div class="font-bold text-amber-950">Teguran II</div>
+                <div class="text-amber-800">Pelanggaran sedang lanjutan</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-amber-300 text-amber-950 font-bold">-2 Poin</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-orange-50 border border-orange-200">
+              <div>
+                <div class="font-bold text-orange-950">Peringatan I</div>
+                <div class="text-orange-800">Pelanggaran berat / Teguran ke-3</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-orange-200 text-orange-950 font-bold">-5 Poin</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-red-50 border border-red-200">
+              <div>
+                <div class="font-bold text-red-900">Peringatan II</div>
+                <div class="text-red-700">Peringatan lanjutan setelah Peringatan I</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-red-200 text-red-950 font-bold">-10 Poin</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-red-900 text-white">
+              <div>
+                <div class="font-bold">Peringatan III</div>
+                <div class="text-red-200">Otomatis Diskualifikasi oleh Wasit</div>
+              </div>
+              <span class="px-2 py-1 rounded bg-white text-red-900 font-bold">DISKUALIFIKASI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Penentuan Kemenangan -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-3">6 Cara Penentuan Kemenangan Kategori Tanding (Pasal 11.6.g)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">1. Menang Angka</h3>
+            <p class="text-slate-600">Poin lebih tinggi. Jika seri, urutan penentu: (1) Hukuman terendah → (2) Nilai prestasi teknik terbanyak (3, 2, 1) → (3) Tambah 1 babak → (4) Berat badan lebih ringan → (5) Undian.</p>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">2. Menang Teknik</h3>
+            <p class="text-slate-600">Lawan tidak dapat melanjutkan (permintaan sendiri/pendamping), keputusan Dokter Pertandingan (maks 120 detik untuk Fit/Unfit), atau 3× hitungan dalam 1 babak.</p>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">3. Menang Mutlak</h3>
+            <p class="text-slate-600">Lawan jatuh karena serangan sah, tidak dapat bangkit segera dan/atau nanar setelah hitungan Wasit ke-10 serta tidak dapat berdiri tegak dengan sikap pasang.</p>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">4. Menang WMP (Wasit Menghentikan Pertandingan)</h3>
+            <p class="text-slate-600">Pertandingan tidak seimbang membahayakan keselamatan Pesilat, atau selisih nilai mencapai <strong>20 poin</strong> (Usia Dini 1 &amp; 2) / <strong>30 poin</strong> (Remaja, Dewasa, Master).</p>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">5. Menang Undur Diri</h3>
+            <p class="text-slate-600">Lawan tidak muncul di gelanggang setelah 3× panggilan dengan interval 30 detik setiap panggilan (kecuali pemberitahuan pengunduran diri dari Manajer Tim).</p>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-slate-900 mb-1">6. Menang Diskualifikasi</h3>
+            <p class="text-slate-600">Lawan mendapat Peringatan III, melakukan pelanggaran berat yang mencederai lawan (keputusan KP &amp; Dokter), atau dinyatakan positif Doping.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Violations -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Daftar Larangan &amp; Pelanggaran Tanding (Pasal 11.6.d)</h2>
+            <p class="text-sm text-slate-600">Filter berdasarkan tingkat pelanggaran untuk melihat rincian butir pelanggaran.</p>
+          </div>
+          <div id="violation-filters" class="flex flex-wrap gap-1.5">
+            <button type="button" data-vlevel="ringan" class="vlevel-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">Ringan (15)</button>
+            <button type="button" data-vlevel="sedang" class="vlevel-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">Sedang (21)</button>
+            <button type="button" data-vlevel="berat" class="vlevel-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">Berat (12)</button>
+          </div>
+        </div>
+        <div id="violation-list" class="grid grid-cols-1 md:grid-cols-2 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: KATEGORI JURUS & SENJATA -->
+    <section id="panel-jurus" class="tab-panel hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-1">Perbandingan Sub-Kategori Jurus (Pasal 10 &amp; Pasal 12)</h2>
+        <p class="text-sm text-slate-600 mb-4">Sistem Gugur • Minimal 3 peserta (jika 2 peserta tetap tanding namun medali tidak dihitung) • Penilaian skala 9.00–10.00 (Median 6 Juri).</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-900 text-white">
+                <th class="p-3 rounded-tl-lg">Aspek</th>
+                <th class="p-3">Jurus Tunggal</th>
+                <th class="p-3">Jurus Tunggal Bebas</th>
+                <th class="p-3">Jurus Ganda</th>
+                <th class="p-3 rounded-tr-lg">Jurus Regu</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-xs">
+              <tr class="bg-white">
+                <td class="p-3 font-semibold text-slate-900">Jumlah Pesilat</td>
+                <td class="p-3">1 Orang</td>
+                <td class="p-3">1 Orang</td>
+                <td class="p-3">2 Orang (1 Tim)</td>
+                <td class="p-3">3 Orang (1 Tim)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-3 font-semibold text-slate-900">Pakaian &amp; Atribut</td>
+                <td class="p-3">Seragam polos IPSI + ikat kepala &amp; kain samping 1 motif.</td>
+                <td class="p-3">Kostum karakter bebas (tanpa hukuman pakaian) + ikat kepala &amp; kain samping.</td>
+                <td class="p-3">Seragam polos PB IPSI + ikat kepala &amp; kain samping 1 motif.</td>
+                <td class="p-3">Seragam hitam polos IPSI + sabuk putih 10 cm (dililit, tidak diikat, baju tak dimasukkan).</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="p-3 font-semibold text-slate-900">Senjata</td>
+                <td class="p-3">Golok &amp; Toya (baku).</td>
+                <td class="p-3">Maksimal 5 pilihan Senjata Nusantara (tumpul, tidak tajam/runcing).</td>
+                <td class="p-3">Wajib (Golok &amp; Toya, tak boleh kembar) + 1 Senjata Nusantara tambahan.</td>
+                <td class="p-3">Tangan Kosong (tanpa senjata).</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-3 font-semibold text-slate-900">Waktu Penampilan</td>
+                <td class="p-3"><strong>3'00"</strong> (Remaja/Dewasa)<br><strong>1'20"</strong> TK / <strong>1'30"</strong> Senjata (UD/PR/Master)</td>
+                <td class="p-3"><strong>3'00"</strong> (Remaja/Dewasa)<br><strong>1'30"</strong> (UD/PR/Master) + Live/Recording Music</td>
+                <td class="p-3"><strong>3'00"</strong> (Remaja/Dewasa)<br><strong>1'30"</strong> (UD/PR/Master)</td>
+                <td class="p-3"><strong>3'00"</strong> (Remaja/Dewasa)<br><strong>1'30"</strong> Regu A (1-6) / Regu B (7-12)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="p-3 font-semibold text-slate-900">Toleransi Waktu</td>
+                <td class="p-3" colspan="4"><strong>±5 detik</strong> (Remaja, Dewasa, Master) • <strong>±10 detik</strong> (Usia Dini &amp; Pra Remaja). Melebihi &gt;5–10 dtk (-0.50); &gt;10 dtk (Diskualifikasi).</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-3 font-semibold text-slate-900">Pengurangan Nilai</td>
+                <td class="p-3">-0.01 (rincian/urutan/tertinggal/senjata lepas tak sentuh matras) &amp; -0.50.</td>
+                <td class="p-3">-0.50 (keluar gelanggang, senjata jatuh tak sesuai sinopsis, waktu &gt;5–10 dtk, akhir tak sesuai sinopsis).</td>
+                <td class="p-3">-0.50 (keluar gelanggang, senjata jatuh di luar, senjata wajib kembar, tahan &gt;5 dtk, pakaian tak 1 motif).</td>
+                <td class="p-3">-0.01 (rincian/urutan/tertinggal) &amp; -0.50 (waktu &gt;5–10 dtk, keluar gelanggang, pakaian salah, tahan &gt;5 dtk).</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="p-3 font-semibold text-slate-900">Penentu Skor Seri</td>
+                <td class="p-3" colspan="4">1) Kebenaran gerak / Serang bela tertinggi → 2) Nilai hukuman lebih rendah → 3) Waktu terdekat 3'00" → 4) Standar Deviasi terendah → 5) Undian koin.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Spesifikasi Senjata -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <h3 class="text-base font-bold text-slate-900 mb-3">Ukuran Senjata Wajib (Golok &amp; Toya)</h3>
+          <div class="space-y-3 text-xs">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900">Usia Dini &amp; Pra-Remaja (Pasal 10 &amp; 12)</div>
+              <ul class="mt-1.5 space-y-1 text-slate-700 list-disc pl-4">
+                <li><strong>Golok/Parang:</strong> Logam/kayu, tidak tajam/runcing, panjang <strong>20–30 cm</strong>.</li>
+                <li><strong>Toya:</strong> Rotan tanpa lapisan, panjang <strong>100–150 cm</strong>, diameter <strong>1,5–2,5 cm</strong>.</li>
+              </ul>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900">Remaja, Dewasa &amp; Master (Pasal 12)</div>
+              <ul class="mt-1.5 space-y-1 text-slate-700 list-disc pl-4">
+                <li><strong>Golok/Parang:</strong> Logam, tidak tajam/runcing, panjang <strong>30–40 cm</strong>.</li>
+                <li><strong>Toya:</strong> Rotan tanpa lapisan, panjang <strong>150–180 cm</strong>, diameter <strong>2,5–3,5 cm</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm lg:col-span-2">
+          <h3 class="text-base font-bold text-slate-900 mb-1">17 Pilihan Senjata Nusantara (Tunggal Bebas &amp; Ganda)</h3>
+          <p class="text-xs text-slate-500 mb-3">Semua bilah harus tumpul, tidak runcing, dan tidak tajam. Untuk Jurus Ganda, dipilih 1 senjata tambahan selain Golok &amp; Toya (tanpa Pecut/atau catatan: di Pasal 12.3.a.2.b tercantum 15 item a–o termasuk Pecut kecuali Golok &amp; Toya yang sudah wajib).</p>
+          <div id="weapons-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: GELANGGANG, APARAT & PROTES -->
+    <section id="panel-aparat" class="tab-panel hidden space-y-6">
+      <!-- Gelanggang Diagrams -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Tata Letak Gelanggang Standar PB IPSI (Pasal 8)</h2>
+            <p class="text-sm text-slate-600">Matras 10 m × 10 m, tebal 5 cm, warna dasar hijau terang, garis putih 5 cm ke dalam, lingkaran tanding Ø 8 m.</p>
+          </div>
+          <div class="inline-flex rounded-lg bg-slate-100 p-1 border border-slate-200" id="arena-toggle">
+            <button type="button" data-arena="tanding" class="arena-btn px-3 py-1.5 rounded-md text-xs font-semibold transition">Gelanggang Tanding (3 Juri)</button>
+            <button type="button" data-arena="jurus" class="arena-btn px-3 py-1.5 rounded-md text-xs font-semibold transition">Gelanggang Jurus (6 Juri)</button>
+          </div>
+        </div>
+        <div id="arena-diagram-container" class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-start"></div>
+      </div>
+
+      <!-- Protes & Banding -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+          <i data-lucide="gavel" class="w-5 h-5 text-red-700"></i>
+          Mekanisme Pengajuan Keberatan / Protes &amp; Banding (Pasal 15)
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-blue-50 border border-blue-200">
+            <span class="inline-block px-2 py-0.5 rounded bg-blue-600 text-white font-bold mb-2">VAR Pelatih — Tanding</span>
+            <ul class="space-y-1 text-slate-700 list-disc pl-4">
+              <li>Maksimal <strong>2× Protes</strong> per pertandingan (selama 3 babak).</li>
+              <li>Mengangkat Kartu Protes untuk tinjauan <em>Video Replay</em> (pelanggaran, jatuhan, atau verifikasi).</li>
+              <li>Diputuskan oleh WKP dibantu PWJ &amp; Wasit (maks <strong>3 menit</strong>).</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-xl bg-indigo-50 border border-indigo-200">
+            <span class="inline-block px-2 py-0.5 rounded bg-indigo-600 text-white font-bold mb-2">VAR Pelatih — Jurus</span>
+            <ul class="space-y-1 text-slate-700 list-disc pl-4">
+              <li>Diberikan <strong>1 Kartu Protes</strong> setiap penampilan.</li>
+              <li>Diajukan setelah penampilan selesai &amp; sebelum pengumuman pemenang.</li>
+              <li><strong>Hanya untuk hukuman</strong>. Diputuskan WKP dibantu KP &amp; PWJ.</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
+            <span class="inline-block px-2 py-0.5 rounded bg-amber-600 text-white font-bold mb-2">Protes Manajer — Tingkat 1</span>
+            <ul class="space-y-1 text-slate-700 list-disc pl-4">
+              <li>Ambil formulir maks <strong>10 menit</strong> setelah keputusan pemenang; serahkan kembali maks <strong>20 menit</strong> + uang protes (non-refundable).</li>
+              <li>Diselesaikan oleh KP + PWJ + WKP maksimal dalam <strong>2 jam</strong>.</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-xl bg-red-50 border border-red-200">
+            <span class="inline-block px-2 py-0.5 rounded bg-red-700 text-white font-bold mb-2">Banding — Tingkat 2 (Final)</span>
+            <ul class="space-y-1 text-slate-700 list-disc pl-4">
+              <li>Ambil formulir banding ke Delegasi Teknik maks <strong>10 menit</strong> setelah putusan Tk. 1; serahkan maks <strong>20 menit</strong> + uang banding.</li>
+              <li>Diselesaikan DT + Tim Medis/Dewan Hakim + 1 Eksekutif PB IPSI maks <strong>2 jam</strong>. Keputusan <strong>Final</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aparat Pertandingan -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-3">Susunan Aparat Pertandingan &amp; Pakaian Dinas (Pasal 13, 14, 16, 17)</h2>
+        <div id="aparat-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: NASKAH LENGKAP -->
+    <section id="panel-naskah" class="tab-panel hidden space-y-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Naskah Peraturan Pertandingan Pencak Silat Nasional 2026</h2>
+            <p class="text-sm text-slate-600">Telusuri seluruh ketentuan dari Surat Pengantar, Pendahuluan, hingga BAB V Pasal 20.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="relative flex-1 sm:flex-initial">
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="naskah-search" type="text" placeholder="Cari kata kunci (mis. VAR, sabuk, 5 detik, doping)..." class="pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 w-full sm:w-72" />
+            </div>
+            <button id="btn-expand-all" type="button" class="px-3 py-2 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Buka Semua</button>
+            <button id="btn-collapse-all" type="button" class="px-3 py-2 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">Tutup Semua</button>
+          </div>
+        </div>
+
+        <div id="bab-filters" class="flex flex-wrap gap-1.5 mb-4"></div>
+        <div id="naskah-count" class="text-xs text-slate-500 mb-3"></div>
+        <div id="naskah-accordion" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 border-t border-slate-800 py-5 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+      <div>
+        <strong class="text-slate-200">PB IPSI — Pengurus Besar Ikatan Pencak Silat Indonesia</strong> • Padepokan Pencak Silat Indonesia, Jl. Raya TMII, Jakarta Timur 13560
+      </div>
+      <div>Sumber: PPPSN Hasil MUNAS XVI PB IPSI 2026 (05/09/2026)</div>
+    </div>
+  </footer>
+
+  <!-- Modal Kalkulator Kelas & Golongan -->
+  <div id="calc-modal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="scale" class="w-5 h-5 text-amber-400"></i>
+          <h3 class="font-bold text-base">Cek Golongan Umur &amp; Kelas Tanding</h3>
+        </div>
+        <button id="btn-close-calc" type="button" class="text-slate-400 hover:text-white p-1 rounded-lg">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="calc-age" class="block text-xs font-semibold text-slate-700 mb-1">Umur (tahun)</label>
+            <input id="calc-age" type="number" min="3" max="80" value="18" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-red-600 focus:outline-none" />
+          </div>
+          <div>
+            <label for="calc-gender" class="block text-xs font-semibold text-slate-700 mb-1">Jenis Kelamin</label>
+            <select id="calc-gender" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-red-600 focus:outline-none">
+              <option value="putra">Putra</option>
+              <option value="putri">Putri</option>
+            </select>
+          </div>
+          <div>
+            <label for="calc-weight" class="block text-xs font-semibold text-slate-700 mb-1">Berat Badan (kg)</label>
+            <input id="calc-weight" type="number" min="15" max="160" step="0.5" value="58" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-red-600 focus:outline-none" />
+          </div>
+        </div>
+        <div id="calc-result" class="rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== DATA PPPSN 2026 ====================
+    const AGE_GROUPS = [
+      {
+        id: 'pra_usia_dini',
+        name: 'Pra Usia Dini',
+        ageRange: '≤ 5 tahun',
+        pasal: 'Pasal 2 & 3',
+        weighIn: 'Tidak ada timbang badan',
+        tandingInfo: null,
+        jurusInfo: {
+          nomor: ['Jurus Tunggal Bebas (Putra & Putri)'],
+          durasi: '1\'30" (toleransi ±10")',
+          senjata: 'Logam/kayu tidak tajam & tidak runcing',
+          tahapan: 'Sistem Gugur — Tampilan Jurus Tunggal Bebas'
+        },
+        highlight: 'Hanya mempertandingkan Kategori Jurus Tunggal Bebas.'
+      },
+      {
+        id: 'usia_dini_1',
+        name: 'Usia Dini 1',
+        ageRange: '> 5 s/d 8 tahun',
+        pasal: 'Pasal 2, 3, 9, 10',
+        weighIn: 'Tidak ada timbang badan',
+        tandingInfo: {
+          kelas: 'Berdasarkan Tinggi Badan (selisih maks 3 cm), Berat Badan (selisih maks 1 kg), dan Usia (selisih maks 1 tahun)',
+          babak: '2 babak × 1,5 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 20 poin → WMP',
+          boleh: ['Semua jenis serangan pukulan', 'Semua jenis serangan tendangan'],
+          larang: ['Semua serangan sikuan', 'Semua serangan dengkulan', 'Semua jenis jatuhan', 'Semua jenis tarikan', 'Semua sapuan depan & belakang', 'Semua jenis guntingan']
+        },
+        jurusInfo: {
+          nomor: ['Jurus Tunggal Tangan Kosong (Pa/Pi)', 'Jurus Tunggal Senjata — Toya & Golok (Pa/Pi)', 'Jurus Tunggal Bebas Tangan Kosong (Pa/Pi)'],
+          durasi: 'Tunggal TK: 1\'20" • Lainnya: 1\'30" (toleransi ±10")',
+          senjata: 'Golok 20–30 cm (logam/kayu tumpul); Toya rotan 100–150 cm (Ø 1,5–2,5 cm)',
+          tahapan: 'Penyisihan: Tangan Kosong • Perempat Final: Senjata • Semifinal & Final: Diundi'
+        },
+        highlight: 'Tanding tanpa kelas berat baku (matching tinggi, berat, usia); dilarang jatuhan, sapuan, guntingan, sikuan, dengkulan.'
+      },
+      {
+        id: 'usia_dini_2',
+        name: 'Usia Dini 2',
+        ageRange: '> 8 s/d 11 tahun',
+        pasal: 'Pasal 2, 3, 9, 10',
+        weighIn: 'Wajib timbang badan (tidak ada toleransi berat)',
+        tandingInfo: {
+          kelas: '20 Kelas Putra & 20 Kelas Putri (Total 40 nomor): Kelas A (26–28 kg) s/d S (>62–64 kg) + Open (>64–68 kg), interval 2 kg',
+          babak: '2 babak × 1,5 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 20 poin → WMP',
+          boleh: ['Semua serangan pukulan & tendangan', 'Sapuan depan & belakang (maks 1 kali)', 'Jatuhan diawali tangkapan kaki', 'Belaan serangan tangan atau pegang bawah body protector/baju dengan 1 tangan'],
+          larang: ['Semua serangan sikuan', 'Semua serangan dengkulan', 'Semua jenis tarikan (kecuali jatuhan dengan tangkapan)', 'Semua jenis guntingan']
+        },
+        jurusInfo: {
+          nomor: ['Tunggal Tangan Kosong', 'Tunggal Senjata (Toya & Golok)', 'Tunggal Lengkap', 'Tunggal Bebas Tangan Kosong', 'Tunggal Bebas Senjata', 'Tunggal Bebas Lengkap', 'Ganda Tangan Kosong', 'Regu A (1–6)'],
+          durasi: 'Tunggal TK: 1\'20" • Lainnya: 1\'30" (toleransi ±10")',
+          senjata: 'Golok 20–30 cm; Toya rotan 100–150 cm (Ø 1,5–2,5 cm)',
+          tahapan: 'Penyisihan: Tangan Kosong • Perempat Final: Senjata • Semifinal & Final: Diundi'
+        },
+        highlight: 'Mulai ada 20 kelas berat badan (26–68 kg), sapuan (1×), dan tangkapan kaki; guntingan masih dilarang.'
+      },
+      {
+        id: 'pra_remaja',
+        name: 'Pra Remaja',
+        ageRange: '> 11 s/d 14 tahun',
+        pasal: 'Pasal 2, 4, 9, 10',
+        weighIn: 'Wajib timbang badan (tidak ada toleransi berat)',
+        tandingInfo: {
+          kelas: '17 Kelas Putra & 17 Kelas Putri (Total 34 nomor): Kelas A (30–33 kg) s/d P (>75–78 kg) + Open (>78–84 kg), interval 3 kg',
+          babak: '3 babak × 2 menit bersih (istirahat 1 menit)',
+          wmp: 'Mengacu ketentuan umum / keselamatan wasit',
+          boleh: ['Semua serangan pukulan & tendangan', 'Sapuan depan & belakang (maks 1 kali)', 'Jatuhan diawali tangkapan kaki', 'Jatuhan teknik guntingan (maks 1 kali)', 'Belaan 1 tangan pada bagian bawah body protector/baju'],
+          larang: ['Semua serangan sikuan', 'Semua serangan dengkulan', 'Semua jenis tarikan (kecuali jatuhan dengan tangkapan)']
+        },
+        jurusInfo: {
+          nomor: ['Tunggal Tangan Kosong', 'Tunggal Senjata (Toya & Golok)', 'Tunggal Lengkap', 'Tunggal Bebas Tangan Kosong', 'Tunggal Bebas Senjata', 'Tunggal Bebas Lengkap', 'Ganda Tangan Kosong', 'Ganda Senjata', 'Regu A (1–6)', 'Regu B (7–12)'],
+          durasi: 'Tunggal TK: 1\'20" • Lainnya: 1\'30" (toleransi ±10")',
+          senjata: 'Golok 20–30 cm; Toya rotan 100–150 cm (Ø 1,5–2,5 cm); Senjata Nusantara',
+          tahapan: 'Penyisihan: Tangan Kosong • Perempat Final: Senjata • Semifinal & Final: Diundi'
+        },
+        highlight: '3 babak × 2 menit; teknik guntingan (1×) mulai diperbolehkan; 10 nomor kategori Jurus.'
+      },
+      {
+        id: 'remaja',
+        name: 'Remaja',
+        ageRange: '> 14 s/d 17 tahun',
+        pasal: 'Pasal 2, 5, 11, 12',
+        weighIn: 'Wajib timbang badan • Putri wajib surat pernyataan tidak hamil',
+        tandingInfo: {
+          kelas: '15 Kelas Putra (<39 s/d >100 kg) & 13 Kelas Putri (<39 s/d >92 kg) — Total 28 nomor',
+          babak: '3 babak × 2 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 30 poin → WMP',
+          boleh: ['Semua teknik Tanding sesuai kaidah (pukulan, tendangan, sikuan/lututan sesuai Pasal 11, sapuan, guntingan, tangkapan 5 detik)'],
+          larang: ['Pelanggaran Ringan, Sedang, dan Berat (Pasal 11.6.d)']
+        },
+        jurusInfo: {
+          nomor: ['Jurus Tunggal (Pa/Pi)', 'Jurus Tunggal Bebas (Pa/Pi)', 'Jurus Ganda (Pa/Pi)', 'Jurus Regu (Pa/Pi)'],
+          durasi: '3\'00" penuh (toleransi ±5 detik)',
+          senjata: 'Golok 30–40 cm; Toya rotan 150–180 cm (Ø 2,5–3,5 cm); 17 pilihan Senjata Nusantara',
+          tahapan: 'Sistem Gugur — Penampilan lengkap (Tangan Kosong & Senjata)'
+        },
+        highlight: 'Menggunakan aturan penuh Kategori Tanding & Jurus (3\'00", toleransi ±5 detik, WMP 30 poin).'
+      },
+      {
+        id: 'dewasa',
+        name: 'Dewasa',
+        ageRange: '> 17 s/d 35 tahun',
+        pasal: 'Pasal 2, 6, 11, 12',
+        weighIn: 'Wajib timbang badan • Putri wajib surat pernyataan tidak hamil',
+        tandingInfo: {
+          kelas: '13 Kelas Putra (<45 s/d >110 kg) & 11 Kelas Putri (<45 s/d >100 kg) — Total 24 nomor',
+          babak: '3 babak × 2 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 30 poin → WMP',
+          boleh: ['Semua teknik Tanding penuh sesuai kaidah Pencak Silat (Pasal 11)'],
+          larang: ['Pelanggaran Ringan, Sedang, dan Berat (Pasal 11.6.d)']
+        },
+        jurusInfo: {
+          nomor: ['Jurus Tunggal (Pa/Pi)', 'Jurus Tunggal Bebas (Pa/Pi)', 'Jurus Ganda (Pa/Pi)', 'Jurus Regu (Pa/Pi)'],
+          durasi: '3\'00" penuh (toleransi ±5 detik)',
+          senjata: 'Golok 30–40 cm; Toya rotan 150–180 cm (Ø 2,5–3,5 cm); 17 pilihan Senjata Nusantara',
+          tahapan: 'Sistem Gugur — Penampilan lengkap, skala nilai 9.00–10.00 (Median 6 Juri)'
+        },
+        highlight: 'Kategori puncak prestasi: 24 nomor Tanding (interval 5 kg) & 4 nomor Jurus penuh.'
+      },
+      {
+        id: 'master_1',
+        name: 'Master 1',
+        ageRange: '> 35 s/d 45 tahun',
+        pasal: 'Pasal 2, 7, 10, 11, 12',
+        weighIn: 'Wajib timbang badan (tidak ada toleransi berat)',
+        tandingInfo: {
+          kelas: '13 Kelas Putra & 11 Kelas Putri (Total 24 nomor, sama dengan Dewasa)',
+          babak: '2 babak × 1,5 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 30 poin → WMP',
+          boleh: ['Teknik Tanding penuh sesuai Pasal 11'],
+          larang: ['Pelanggaran Ringan, Sedang, dan Berat (Pasal 11.6.d)']
+        },
+        jurusInfo: {
+          nomor: ['Tunggal Tangan Kosong', 'Tunggal Bersenjata', 'Tunggal Bebas Tangan Kosong', 'Tunggal Bebas Bersenjata', 'Ganda Tangan Kosong', 'Ganda Bersenjata*', 'Regu A', 'Regu B'],
+          durasi: 'Mengacu Pasal 10 (1\'20"/1\'30") & Pasal 12 (toleransi ±5" pada aturan jurus Master)',
+          senjata: 'Golok 30–40 cm; Toya rotan 150–180 cm (Ø 2,5–3,5 cm)',
+          tahapan: 'Pasal 10: Penyisihan TK, Perempat Final Senjata, Semifinal/Final Diundi'
+        },
+        highlight: 'Tanding dipersingkat menjadi 2 babak × 1,5 menit bersih; Jurus dipecah per nomor TK/Senjata.'
+      },
+      {
+        id: 'master_2',
+        name: 'Master 2',
+        ageRange: '45 tahun ke atas',
+        pasal: 'Pasal 2, 7, 10, 11, 12',
+        weighIn: 'Wajib timbang badan (tidak ada toleransi berat)',
+        tandingInfo: {
+          kelas: '13 Kelas Putra & 11 Kelas Putri (Total 24 nomor, sama dengan Dewasa)',
+          babak: '2 babak × 1 menit bersih (istirahat 1 menit)',
+          wmp: 'Selisih nilai 30 poin → WMP',
+          boleh: ['Teknik Tanding penuh sesuai Pasal 11'],
+          larang: ['Pelanggaran Ringan, Sedang, dan Berat (Pasal 11.6.d)']
+        },
+        jurusInfo: {
+          nomor: ['Tunggal Tangan Kosong', 'Tunggal Bersenjata', 'Tunggal Bebas Tangan Kosong', 'Tunggal Bebas Bersenjata', 'Ganda Tangan Kosong', 'Ganda Bersenjata*', 'Regu A', 'Regu B'],
+          durasi: 'Mengacu Pasal 10 (1\'20"/1\'30")',
+          senjata: 'Golok 30–40 cm; Toya rotan 150–180 cm (Ø 2,5–3,5 cm)',
+          tahapan: 'Pasal 10: Penyisihan TK, Perempat Final Senjata, Semifinal/Final Diundi'
+        },
+        highlight: 'Tanding 2 babak × 1 menit bersih untuk menjaga kebugaran & keselamatan atlet senior 45+.'
+      }
+    ];
+
+    const WEIGHT_CLASSES = {
+      usia_dini_2: {
+        title: 'Usia Dini 2 (> 8 s/d 11 tahun) — Pasal 3.3',
+        summary: '20 Kelas Putra & 20 Kelas Putri (Total 40 Nomor)',
+        rows: [
+          ['1', '26 kg sampai 28 kg', 'A', '26 kg sampai 28 kg', 26, 28, 26, 28],
+          ['2', 'Di atas 28 kg sampai 30 kg', 'B', 'Di atas 28 kg sampai 30 kg', 28.01, 30, 28.01, 30],
+          ['3', 'Di atas 30 kg sampai 32 kg', 'C', 'Di atas 30 kg sampai 32 kg', 30.01, 32, 30.01, 32],
+          ['4', 'Di atas 32 kg sampai 34 kg', 'D', 'Di atas 32 kg sampai 34 kg', 32.01, 34, 32.01, 34],
+          ['5', 'Di atas 34 kg sampai 36 kg', 'E', 'Di atas 34 kg sampai 36 kg', 34.01, 36, 34.01, 36],
+          ['6', 'Di atas 36 kg sampai 38 kg', 'F', 'Di atas 36 kg sampai 38 kg', 36.01, 38, 36.01, 38],
+          ['7', 'Di atas 38 kg sampai 40 kg', 'G', 'Di atas 38 kg sampai 40 kg', 38.01, 40, 38.01, 40],
+          ['8', 'Di atas 40 kg sampai 42 kg', 'H', 'Di atas 40 kg sampai 42 kg', 40.01, 42, 40.01, 42],
+          ['9', 'Di atas 42 kg sampai 44 kg', 'I', 'Di atas 42 kg sampai 44 kg', 42.01, 44, 42.01, 44],
+          ['10', 'Di atas 44 kg sampai 46 kg', 'J', 'Di atas 44 kg sampai 46 kg', 44.01, 46, 44.01, 46],
+          ['11', 'Di atas 46 kg sampai 48 kg', 'K', 'Di atas 46 kg sampai 48 kg', 46.01, 48, 46.01, 48],
+          ['12', 'Di atas 48 kg sampai 50 kg', 'L', 'Di atas 48 kg sampai 50 kg', 48.01, 50, 48.01, 50],
+          ['13', 'Di atas 50 kg sampai 52 kg', 'M', 'Di atas 50 kg sampai 52 kg', 50.01, 52, 50.01, 52],
+          ['14', 'Di atas 52 kg sampai 54 kg', 'N', 'Di atas 52 kg sampai 54 kg', 52.01, 54, 52.01, 54],
+          ['15', 'Di atas 54 kg sampai 56 kg', 'O', 'Di atas 54 kg sampai 56 kg', 54.01, 56, 54.01, 56],
+          ['16', 'Di atas 56 kg sampai 58 kg', 'P', 'Di atas 56 kg sampai 58 kg', 56.01, 58, 56.01, 58],
+          ['17', 'Di atas 58 kg sampai 60 kg', 'Q', 'Di atas 58 kg sampai 60 kg', 58.01, 60, 58.01, 60],
+          ['18', 'Di atas 60 kg sampai 62 kg', 'R', 'Di atas 60 kg sampai 62 kg', 60.01, 62, 60.01, 62],
+          ['19', 'Di atas 62 kg sampai 64 kg', 'S', 'Di atas 62 kg sampai 64 kg', 62.01, 64, 62.01, 64],
+          ['20', 'Di atas 64 kg sampai 68 kg', 'Open', 'Di atas 64 kg sampai 68 kg', 64.01, 68, 64.01, 68]
+        ]
+      },
+      pra_remaja: {
+        title: 'Pra-Remaja (> 11 s/d 14 tahun) — Pasal 4.1',
+        summary: '17 Kelas Putra & 17 Kelas Putri (Total 34 Nomor)',
+        rows: [
+          ['1', '30 kg sampai 33 kg', 'A', '30 kg sampai 33 kg', 30, 33, 30, 33],
+          ['2', 'Di atas 33 kg sampai 36 kg', 'B', 'Di atas 33 kg sampai 36 kg', 33.01, 36, 33.01, 36],
+          ['3', 'Di atas 36 kg sampai 39 kg', 'C', 'Di atas 36 kg sampai 39 kg', 36.01, 39, 36.01, 39],
+          ['4', 'Di atas 39 kg sampai 42 kg', 'D', 'Di atas 39 kg sampai 42 kg', 39.01, 42, 39.01, 42],
+          ['5', 'Di atas 42 kg sampai 45 kg', 'E', 'Di atas 42 kg sampai 45 kg', 42.01, 45, 42.01, 45],
+          ['6', 'Di atas 45 kg sampai 48 kg', 'F', 'Di atas 45 kg sampai 48 kg', 45.01, 48, 45.01, 48],
+          ['7', 'Di atas 48 kg sampai 51 kg', 'G', 'Di atas 48 kg sampai 51 kg', 48.01, 51, 48.01, 51],
+          ['8', 'Di atas 51 kg sampai 54 kg', 'H', 'Di atas 51 kg sampai 54 kg', 51.01, 54, 51.01, 54],
+          ['9', 'Di atas 54 kg sampai 57 kg', 'I', 'Di atas 54 kg sampai 57 kg', 54.01, 57, 54.01, 57],
+          ['10', 'Di atas 57 kg sampai 60 kg', 'J', 'Di atas 57 kg sampai 60 kg', 57.01, 60, 57.01, 60],
+          ['11', 'Di atas 60 kg sampai 63 kg', 'K', 'Di atas 60 kg sampai 63 kg', 60.01, 63, 60.01, 63],
+          ['12', 'Di atas 63 kg sampai 66 kg', 'L', 'Di atas 63 kg sampai 66 kg', 63.01, 66, 63.01, 66],
+          ['13', 'Di atas 66 kg sampai 69 kg', 'M', 'Di atas 66 kg sampai 69 kg', 66.01, 69, 66.01, 69],
+          ['14', 'Di atas 69 kg sampai 72 kg', 'N', 'Di atas 69 kg sampai 72 kg', 69.01, 72, 69.01, 72],
+          ['15', 'Di atas 72 kg sampai 75 kg', 'O', 'Di atas 72 kg sampai 75 kg', 72.01, 75, 72.01, 75],
+          ['16', 'Di atas 75 kg sampai 78 kg', 'P', 'Di atas 75 kg sampai 78 kg', 75.01, 78, 75.01, 78],
+          ['17', 'Di atas 78 kg sampai 84 kg', 'Open', 'Di atas 78 kg sampai 84 kg', 78.01, 84, 78.01, 84]
+        ]
+      },
+      remaja: {
+        title: 'Remaja (> 14 s/d 17 tahun) — Pasal 5.1',
+        summary: '15 Kelas Putra & 13 Kelas Putri (Total 28 Nomor)',
+        rows: [
+          ['1', 'Di bawah 39 kg', '< 39', 'Di bawah 39 kg', 0, 38.99, 0, 38.99],
+          ['2', '39 kg sampai 43 kg', 'A', '39 kg sampai 43 kg', 39, 43, 39, 43],
+          ['3', 'Di atas 43 kg sampai 47 kg', 'B', 'Di atas 43 kg sampai 47 kg', 43.01, 47, 43.01, 47],
+          ['4', 'Di atas 47 kg sampai 51 kg', 'C', 'Di atas 47 kg sampai 51 kg', 47.01, 51, 47.01, 51],
+          ['5', 'Di atas 51 kg sampai 55 kg', 'D', 'Di atas 51 kg sampai 55 kg', 51.01, 55, 51.01, 55],
+          ['6', 'Di atas 55 kg sampai 59 kg', 'E', 'Di atas 55 kg sampai 59 kg', 55.01, 59, 55.01, 59],
+          ['7', 'Di atas 59 kg sampai 63 kg', 'F', 'Di atas 59 kg sampai 63 kg', 59.01, 63, 59.01, 63],
+          ['8', 'Di atas 63 kg sampai 67 kg', 'G', 'Di atas 63 kg sampai 67 kg', 63.01, 67, 63.01, 67],
+          ['9', 'Di atas 67 kg sampai 71 kg', 'H', 'Di atas 67 kg sampai 71 kg', 67.01, 71, 67.01, 71],
+          ['10', 'Di atas 71 kg sampai 75 kg', 'I', 'Di atas 71 kg sampai 75 kg', 71.01, 75, 71.01, 75],
+          ['11', 'Di atas 75 kg sampai 79 kg', 'J', 'Di atas 75 kg sampai 79 kg', 75.01, 79, 75.01, 79],
+          ['12', 'Di atas 79 kg sampai 83 kg', 'K', '—', 79.01, 83, null, null],
+          ['13', 'Di atas 83 kg sampai 87 kg', 'L', '—', 83.01, 87, null, null],
+          ['14', 'Di atas 87 kg sampai 100 kg', 'Open 1', 'Di atas 79 kg sampai 92 kg', 87.01, 100, 79.01, 92],
+          ['15', 'Di atas 100 kg', 'Open 2', 'Di atas 92 kg', 100.01, 999, 92.01, 999]
+        ]
+      },
+      dewasa_master: {
+        title: 'Dewasa (> 17–35 th) & Master 1/2 (> 35 th) — Pasal 6 & 7',
+        summary: '13 Kelas Putra & 11 Kelas Putri (Total 24 Nomor)',
+        rows: [
+          ['1', 'Di bawah 45 kg', '< 45', 'Di bawah 45 kg', 0, 44.99, 0, 44.99],
+          ['2', '45 kg sampai 50 kg', 'A', '45 kg sampai 50 kg', 45, 50, 45, 50],
+          ['3', 'Di atas 50 kg sampai 55 kg', 'B', 'Di atas 50 kg sampai 55 kg', 50.01, 55, 50.01, 55],
+          ['4', 'Di atas 55 kg sampai 60 kg', 'C', 'Di atas 55 kg sampai 60 kg', 55.01, 60, 55.01, 60],
+          ['5', 'Di atas 60 kg sampai 65 kg', 'D', 'Di atas 60 kg sampai 65 kg', 60.01, 65, 60.01, 65],
+          ['6', 'Di atas 65 kg sampai 70 kg', 'E', 'Di atas 65 kg sampai 70 kg', 65.01, 70, 65.01, 70],
+          ['7', 'Di atas 70 kg sampai 75 kg', 'F', 'Di atas 70 kg sampai 75 kg', 70.01, 75, 70.01, 75],
+          ['8', 'Di atas 75 kg sampai 80 kg', 'G', 'Di atas 75 kg sampai 80 kg', 75.01, 80, 75.01, 80],
+          ['9', 'Di atas 80 kg sampai 85 kg', 'H', 'Di atas 80 kg sampai 85 kg', 80.01, 85, 80.01, 85],
+          ['10', 'Di atas 85 kg sampai 90 kg', 'I', '—', 85.01, 90, null, null],
+          ['11', 'Di atas 90 kg sampai 95 kg', 'J', '—', 90.01, 95, null, null],
+          ['12', 'Di atas 95 kg sampai 110 kg', 'Open 1', 'Di atas 85 kg sampai 100 kg', 95.01, 110, 85.01, 100],
+          ['13', 'Di atas 110 kg', 'Open 2', 'Di atas 100 kg', 110.01, 999, 100.01, 999]
+        ]
+      }
+    };
+
+    const VIOLATIONS = {
+      ringan: [
+        'Tidak menggunakan salah satu unsur kaidah Pencak Silat.',
+        'Kedua kaki atau seluruh tubuh keluar dari gelanggang (sengaja/tidak sengaja) di setiap babak.',
+        'Melakukan sapuan depan/belakang atau guntingan sambil merebahkan diri tanpa mengenai sasaran (mengulur waktu).',
+        'Berkomunikasi dengan orang luar menggunakan isyarat atau perkataan saat pertandingan berlangsung.',
+        'Kedua atau salah satu Pesilat pasif lebih dari 10 detik.',
+        'Sengaja membalikkan badan membelakangi lawan saat bertanding.',
+        'Memegang pakaian, body protector, atau anggota badan lawan secara langsung/tidak langsung (kecuali proses jatuhan tangkapan).',
+        'Berjalan, berlari, melompat-lompat, dan melakukan sikap pasang dengan mengepal dua tangan.',
+        'Tidak mengikuti instruksi Wasit.',
+        'Melakukan sikap pasang terlalu rendah di jarak serang bela.',
+        'Jatuh karena bukan teknik jatuhan (kecuali serangan lawan yang sah).',
+        'Melakukan tarikan langsung body protector, pakaian, dan anggota badan tanpa serangan.',
+        'Mengarahkan jari tangan ke arah wajah lawan (feinting hand) dalam jarak serang.',
+        'Memegang kaki dengan tangan secara langsung ketika kaki lawan masih di atas matras.',
+        'Pesilat jatuh karena hilang keseimbangan.'
+      ],
+      sedang: [
+        'Memegang body protector/pakaian/anggota badan lawan dengan 1 atau 2 tangan sambil melakukan pukulan dan tendangan.',
+        'Merangkul, menggumul, menjambak (menarik rambut/jilbab).',
+        'Menginjak lawan saat berada di bawah.',
+        'Melakukan serangan tunggal ke sasaran tungkai atas tanpa diawali atau diikuti serangan lanjutan.',
+        'Melakukan teknik jatuhan sah lalu dilanjutkan memukul/menendang (jatuhan menjadi batal).',
+        'Melakukan tarikan langsung body protector, pakaian, dan anggota badan dengan serangan.',
+        'Melakukan sapuan depan/belakang atau guntingan tidak mengenai lawan untuk mengulur waktu.',
+        'Melakukan jatuhan dengan cara menarik satu/dua kaki yang masih berpijak di matras.',
+        'Sengaja melemparkan atau mendorong lawan keluar gelanggang.',
+        'Memukul/menendang sasaran tidak sah secara menyerempet tanpa menyebabkan cedera.',
+        'Menyerang sasaran sah lalu bergeser ke sasaran tidak sah (sengaja/tidak sengaja).',
+        'Melakukan counter attack setelah dijatuhkan.',
+        'Setelah hitungan Wasit akibat serangan sah, daya tahan menurun dan tidak dalam posisi siap hingga aba-aba Wasit.',
+        'Sengaja mengulur waktu (menjatuhkan diri, bergerak pelan, melepas ikatan rambut, membetulkan pelindung, membuka tape tanpa izin Wasit).',
+        'Berganti pakaian karena sobek lebih dari 3 menit.',
+        'Menyerang lawan setelah aba-aba "Henti" dan/atau bunyi gong tanda akhir babak.',
+        'Sengaja bersembunyi di belakang Wasit.',
+        'Menyentuh Wasit selama pertandingan dengan sengaja.',
+        'Sengaja memberikan sasaran tidak sah untuk diserang lawan (diving).',
+        'Merangkul lawan dalam proses pembelaan.',
+        'Memegang kaki dengan tangan secara langsung saat kaki lawan masih di matras hingga menyebabkan lawan jatuh.'
+      ],
+      berat: [
+        'Menyerang secara langsung sasaran tidak sah (leher, kepala, kemaluan / pusar ke bawah), cedera maupun tidak cedera.',
+        'Menarik atau mendorong Wasit selama pertandingan dengan sengaja.',
+        'Serangan langsung pada persendian lutut.',
+        'Sengaja melemparkan atau mendorong lawan keluar gelanggang hingga mengakibatkan cedera.',
+        'Membenturkan/menghantukkan kepala dan menyerang dengan kepala (Headbutt).',
+        'Menyerang sasaran sah lalu bergeser ke sasaran tidak sah hingga menyebabkan cedera.',
+        'Menyerang sebelum aba-aba "MULAI" atau sesudah aba-aba "BERHENTI" hingga menyebabkan lawan cedera.',
+        'Menggigit dan mencakar (serta meludahi lawan pada Pasal 9).',
+        'Memegang/menarik body protector atau baju sambil melakukan sikutan/dengkulan.',
+        'Melakukan provokasi verbal maupun non-verbal terhadap lawan, aparat pertandingan, dan/atau penonton.',
+        'Teknik jatuhan dengan tangkapan di mana kepala atau leher lawan terlebih dahulu membentur matras.',
+        'Menjatuhkan lawan dengan memegang, menarik, dan mencengkeram baju/body protector/anggota badan sambil menjatuhkan diri.'
+      ]
+    };
+
+    const WEAPONS = [
+      ['1. Celurit', 'Panjang 30–40 cm'],
+      ['2. Keris', 'Bilah 30–40 cm (tanpa pegangan)'],
+      ['3. Pecut', 'Sesuai standar tumpul'],
+      ['4. Pisau', 'Panjang 15–20 cm'],
+      ['5. Trisula', 'Panjang 30–40 cm'],
+      ['6. Kerambit', 'Sesuai standar tumpul'],
+      ['7. Kipas', 'Senjata Nusantara'],
+      ['8. Kujang', 'Senjata Nusantara'],
+      ['9. Parang Panjang', 'Panjang maks 60 cm'],
+      ['10. Badik', 'Senjata Nusantara'],
+      ['11. Belati', 'Senjata Nusantara'],
+      ['12. Sewar', 'Senjata Nusantara'],
+      ['13. Lading', 'Senjata Nusantara'],
+      ['14. Sikin', 'Senjata Nusantara'],
+      ['15. Rencong', 'Senjata Nusantara'],
+      ['16. Golok', '30–40 cm (Remaja/Dewasa) • 20–30 cm (UD/PR)'],
+      ['17. Toya', 'Rotan 150–180 cm (Ø 2,5–3,5 cm) / 100–150 cm (UD/PR)']
+    ];
+
+    const APARAT_LIST = [
+      { role: 'Delegasi Teknik (DT)', tag: 'Tenaga Teknis', desc: 'Pendamping & pengarah panitia, memutus protes banding bersama KP/Tim Medis/WKP, berwenang menghentikan/menunda pertandingan, lapor ke PB IPSI maks 1 bulan.' },
+      { role: 'Asisten Delegasi Teknik (ADT)', tag: 'Single Event', desc: 'Memantau kepatuhan PPPSN, memverifikasi akreditasi/usia peserta, menyusun jadwal & menyampaikan spesifikasi teknis peralatan.' },
+      { role: 'Dewan Hakim (DH)', tag: 'Multi Event', desc: 'Terdiri dari 1 Ketua, 1 Petugas Lokal, 1 PB IPSI. Mengawasi & mengevaluasi perilaku Tenaga Teknis, Petugas, Ofisial, Pesilat, dan Suporter.' },
+      { role: 'Ketua Pertandingan (KP)', tag: '2 Orang / Gelanggang', desc: 'Wasit Juri Nasional Senior (Kelas I/II). Memimpin Rapat Teknik, mengatur kelancaran gelanggang, memerintah revisi nilai, & bertanggung jawab atas waktu Jurus.' },
+      { role: 'Pengawas/Dewan Wasit Juri (PWJ)', tag: '3 Orang (Event PB IPSI)', desc: 'Menyusun penugasan Wasit Juri, mengevaluasi penilaian, memutus protes VAR bersama WKP, serta mengenakan seragam putih sabuk kuning 10 cm.' },
+      { role: 'Wasit Juri (WJ)', tag: '10 Orang / Gelanggang', desc: 'Tanding: 1 Wasit + 3 Juri. Jurus: 4–6 Juri (genap). Memimpin laga, memberi pembinaan/teguran/peringatan, & menilai dengan seragam putih sabuk kuning 10 cm (jilbab putih tanpa peniti).' },
+      { role: 'Wasit Komisi Protes (WKP)', tag: 'Fokus VAR', desc: 'Menganalisis Video Replay, mengangkat kartu Sah/Tidak Sah dalam batas waktu maksimal 3 menit.' },
+      { role: 'Dokter Pertandingan (DP)', tag: 'Medis', desc: 'Memeriksa pesilat cedera atas permintaan Wasit maksimal 5 menit (120 detik untuk Fit/Unfit di Pasal 11) dan merekomendasikan kelayakan tanding.' },
+      { role: 'Ketua Tim TI (KTI)', tag: 'Digital Scoring', desc: 'Mengelola sistem digital score, jaringan, server, petugas VAR (1/gelanggang), dan operator scoring (1/gelanggang).' },
+      { role: 'Manajer Kompetisi', tag: 'Operasional', desc: 'Menyusun rencana teknis, mengoordinasikan seluruh unsur pertandingan, & mengadakan rapat koordinasi pra-event.' },
+      { role: 'Manajer Sarana & Prasarana', tag: 'Logistik Gelanggang', desc: 'Memastikan matras, boundary line, scoring table, perangkat elektronik, & tata letak 5 area (atlet, pelatih, wasit juri, media, VIP).' },
+      { role: '7 Petugas Teknis & Pakaian Resmi', tag: 'Pasal 13.2 & 17', desc: 'Sekretaris, Pengamat Waktu, Operator IT, Announcer, Petugas Medis, Petugas Lapangan, Petugas Timbang Badan. DT/DH/WKP/KP memakai Jas/Blazer hitam polos, kemeja putih, dasi merah/hitam, pantofel hitam.' }
+    ];
+
+    const NASKAH_SECTIONS = [
+      {
+        id: 'surat',
+        bab: 'Pengantar',
+        title: 'Surat Pengantar & Surat Tugas PB IPSI (2026)',
+        content: [
+          '<strong>Surat Instruksi PB IPSI No. 50 /SJ/PB IPSI /IX/2026</strong> (Jakarta, 5 September 2026): Peraturan Pertandingan Pencak Silat Nasional (PPPSN) hasil MUNAS XVI PB IPSI tahun 2026 telah selesai disempurnakan pada RAKERNAS PB IPSI tanggal 5 September 2026 di Jakarta. Terhitung mulai tanggal <strong>6 September 2026</strong>, seluruh pertandingan Pencak Silat di Indonesia WAJIB mengacu pada PPPSN Hasil MUNAS 2026. Ditandatangani oleh Sekretaris Jenderal Abdul Karim Aljufri a.n. Ketua Umum PB IPSI (Sugiono).',
+          '<strong>Surat Tugas No. ST-26 /PB IPSI/VIII/2026</strong> (24 Agustus 2026): Menugaskan 12 anggota Tim Penyempurnaan PPPSN pada 26 Agustus – 5 September 2026 di Padepokan Pencak Silat Indonesia – TMII Jakarta (Sunarno, Dede Iman Nurgana, Drs. Maryatno, Dr. Haris Nugroho, Dr. Hendro Wardoyo, Dr. Indro Catur Haryono, Edy Rusmawan, Drs. Ferry Hendarsin, Johanes Edison Buru, Dr. Gde Suwiwa, Dr. Rony Syaifullah, Acep Solihin).'
+        ]
+      },
+      {
+        id: 'pendahuluan',
+        bab: 'Pendahuluan',
+        title: 'Pendahuluan — Asas & Kategori Utama',
+        content: [
+          'Pertandingan Pencak Silat diselenggarakan berdasarkan rasa persaudaraan dan jiwa kesatria dengan menggunakan unsur-unsur bela diri, seni dan olahraga Pencak Silat serta menjunjung tinggi <strong>PRASETYA PESILAT INDONESIA</strong>.',
+          'Kategori pertandingan Pencak Silat terdiri dari: <strong>I. Kategori TANDING</strong> dan <strong>II. Kategori JURUS</strong>.'
+        ]
+      },
+      {
+        id: 'pasal1',
+        bab: 'BAB I',
+        title: 'Pasal 1 — Pengertian Setiap Kategori',
+        content: [
+          '<strong>1. Kategori Tanding:</strong> Menampilkan 2 orang Pesilat dari sudut berbeda yang saling berhadapan menggunakan unsur pembelaan dan serangan (menangkis/mengelak/mengena/menyerang sasaran dan menjatuhkan lawan) dengan teknik, taktik, stamina, semangat juang, serta Kaidah (Sikap Pasang dan Pola Langkah).',
+          '<strong>2. Kategori Jurus:</strong> (a) <strong>Jurus Tunggal</strong> (1 Pesilat memperagakan Jurus Tunggal Baku tangan kosong & bersenjata); (b) <strong>Jurus Tunggal Bebas</strong> (1 Pesilat menampilkan koreografi dengan senjata Nusantara bilah tumpul/tidak runcing/tidak tajam, boleh iringan live music atau recording); (c) <strong>Jurus Ganda</strong> (2 Pesilat dari tim sama memperagakan serang-bela tangan kosong, bersenjata wajib golok & toya, serta 1 pilihan senjata Nusantara; senjata boleh beradu menimbulkan bunyi/percikan, bilah tumpul); (d) <strong>Jurus Regu</strong> (3 Pesilat dari tim sama memperagakan Jurus Regu secara kompak dengan tangan kosong).'
+        ]
+      },
+      {
+        id: 'pasal2',
+        bab: 'BAB I',
+        title: 'Pasal 2 — Penggolongan Umur, Timbang Badan & Surat Sehat',
+        content: [
+          '<strong>1. Penggolongan Umur (Putra & Putri):</strong> (a) Pra Usia Dini ≤ 5 th; (b) Usia Dini 1 > 5 s/d 8 th; (c) Usia Dini 2 > 8 s/d 11 th; (d) Pra Remaja > 11 s/d 14 th; (e) Remaja > 14 s/d 17 th; (f) Dewasa > 17 s/d 35 th; (g) Master 1 > 35 s/d 45 th; (h) Master 2 ≥ 45 th.',
+          '<strong>2–3. Kebenaran & Patokan Umur:</strong> Dibuktikan dengan Akta Kelahiran/Ijazah/Paspor asli atau fotokopi legalisasi, berpedoman pada umur di bulan pertandingan dimulai.',
+          '<strong>4. Timbang Badan:</strong> Pra Usia Dini & Usia Dini 1 tidak timbang badan. Usia Dini 2 s/d Master 2 wajib timbang badan khusus Tanding; tidak ada toleransi berat badan; dilakukan pagi hari sebelum bertanding (hanya 2×: penyisihan & semi final), memakai seragam kering tanpa sabuk/pelindung kemaluan/sendi (ruang terpisah, boleh lepas pakaian dengan handuk); gagal timbang = diskualifikasi.',
+          '<strong>5. Surat Keterangan Sehat:</strong> Dikeluarkan dokter RS/RS Tipe D/Puskesmas (maks 1 minggu sebelum pertandingan). Putri Remaja & Dewasa tidak boleh hamil dan wajib mengisi surat pernyataan tidak hamil. Tanpa surat sehat = diskualifikasi.'
+        ]
+      },
+      {
+        id: 'pasal3_7',
+        bab: 'BAB I',
+        title: 'Pasal 3–7 — Kategori & Kelas Pertandingan Semua Golongan',
+        content: [
+          '<strong>Pasal 3 (Pra Usia Dini, Usia Dini 1 & 2):</strong> Pra Usia Dini hanya Jurus Tunggal Bebas. Usia Dini 1 Tanding berdasarkan kesamaan tinggi (selisih maks 3 cm), berat (selisih maks 1 kg), dan usia (selisih maks 1 tahun), plus 3 nomor Jurus. Usia Dini 2 memiliki 20 kelas Tanding Putra & 20 Putri (A 26–28 kg s/d Open >64–68 kg) serta 8 nomor Jurus.',
+          '<strong>Pasal 4 (Pra-Remaja):</strong> 17 kelas Tanding Putra & 17 Putri (A 30–33 kg s/d Open >78–84 kg) serta 10 nomor Jurus (hingga Regu B 7–12).',
+          '<strong>Pasal 5 (Remaja):</strong> 15 kelas Tanding Putra (<39 s/d Open 2 >100 kg) & 13 Putri (<39 s/d Open 2 >92 kg), plus 4 nomor Jurus.',
+          '<strong>Pasal 6 (Dewasa):</strong> 13 kelas Tanding Putra (<45 s/d Open 2 >110 kg) & 11 Putri (<45 s/d Open 2 >100 kg), plus 4 nomor Jurus.',
+          '<strong>Pasal 7 (Master 1 & 2):</strong> Tanding 13 kelas Putra & 11 Putri (sama dengan Dewasa). Jurus dipecah menjadi 8 nomor (Tunggal TK, Tunggal Bersenjata, Tunggal Bebas TK, Tunggal Bebas Bersenjata, Ganda TK, Ganda Bersenjata, Regu A, Regu B).'
+        ]
+      },
+      {
+        id: 'pasal8',
+        bab: 'BAB I',
+        title: 'Pasal 8 — Prasarana dan Sarana Pertandingan',
+        content: [
+          '<strong>1–2. Gelanggang Tanding & Jurus:</strong> Matras standar PB IPSI 10 m × 10 m, tebal 5 cm, rata tidak licin, hijau terang, garis putih selebar 5 cm ke dalam. Bidang tanding lingkaran diameter 8 m. Sudut Merah, Sudut Biru, 2 Sudut Kuning (Netral), Kotak Pelatih (1,5 m), 3 Juri (Tanding) / 6 Juri (Jurus), Meja Aparat, Kamera, Tim Medis, Delegasi Teknik, dan Meja VAR.',
+          '<strong>3. Perlengkapan Gelanggang (24 Item):</strong> Matras 5 cm, Gong & pemukul, Lampu Babak, Lampu Hasil, Mikrofon, Stopwatch, Meja, Kursi, Pulpen, Laptop digital scoring, Printer/fotokopi, Kotak Pelatih, Layar & Proyektor, Mesin Timbang, Body Protector, Ember, Keset, Alat pel, Podium Pemenang, Timer Hitung Mundur, Tempat penyimpanan senjata Golok/Toya, Tempat senjata terperiksa, Alat ukur meteran, dan Peluit.'
+        ]
+      },
+      {
+        id: 'pasal9',
+        bab: 'BAB II',
+        title: 'Pasal 9 — Kategori TANDING Pra Usia Dini, Usia Dini, dan Pra Remaja',
+        content: [
+          '<strong>1. Perlengkapan:</strong> Seragam hitam standar tanpa garis/pipa/bordir pribadi; panjang lengan & celana maks 5 cm di atas pergelangan; logo IPSI dada kanan & daerah dada kiri (maks Ø 10 cm); sponsor lengan kanan; lambang provinsi lengan kiri; nama provinsi di punggung maks 35×25 cm; hijab hitam untuk Putri; ganti pakaian robek maks 3 menit. Body Protector merah/biru standar PB IPSI, pelindung kemaluan, pelindung sendi maks 1 cm, gamsil bagi pengguna kawat gigi, dilarang berkacamata (lensa kontak wajib surat dokter mata), kuku pendek.',
+          '<strong>2–3. Sistem & Babak:</strong> Sistem Gugur. Usia Dini 1 & 2 = 2 babak × 1,5 menit bersih (istirahat 1 menit). Pra Remaja = 3 babak × 2 menit bersih (istirahat 1 menit).',
+          '<strong>4. Nilai, Teknik & Pelanggaran:</strong> Nilai 1 (tangan), 2 (kaki), 3 (jatuhan). Selisih 20 poin pada Usia Dini 1 & 2 = WMP. Teknik yang diperbolehkan/dilarang serta klasifikasi Pelanggaran Ringan, Sedang, Berat mengacu pada kelompok usia masing-masing dan hukuman mengacu Pasal 11.6.4.'
+        ]
+      },
+      {
+        id: 'pasal10',
+        bab: 'BAB II',
+        title: 'Pasal 10 — Kategori JURUS Pra Usia Dini, Usia Dini, Pra Remaja, dan Master',
+        content: [
+          '<strong>1. Perlengkapan & Senjata:</strong> Pakaian mengacu kategori Remaja/Dewasa. Usia Dini: senjata logam/kayu tidak tajam/runcing. Pra Remaja/Remaja: golok, toya, senjata Nusantara. Golok Usia Dini & Pra-Remaja 20–30 cm; Toya rotan 100–150 cm (Ø 1,5–2,5 cm) tanpa lapisan.',
+          '<strong>2–3. Sistem, Tahapan & Waktu:</strong> Sistem Gugur. Pra Usia Dini tampil Jurus Tunggal Bebas. Usia Dini 1, 2, Pra Remaja, dan Master: Penyisihan (Tangan Kosong), Perempat Final (Senjata), Semifinal & Final (Diundi). Durasi: Jurus Tunggal Tangan Kosong 1\'20"; nomor lainnya 1\'30" dengan toleransi waktu ±10".',
+          '<strong>4–5. Penilaian & Arena:</strong> Juri minimal 4 orang (harus genap); arena menyesuaikan Dewasa.'
+        ]
+      },
+      {
+        id: 'pasal11',
+        bab: 'BAB II',
+        title: 'Pasal 11 — Kategori TANDING Remaja, Dewasa, Master',
+        content: [
+          '<strong>1–3. Perlengkapan, Sistem & Waktu:</strong> Perlengkapan sama dengan Pasal 9. Sistem Gugur. Remaja & Dewasa = 3 babak × 2 menit bersih; Master 1 = 2 babak × 1,5 menit bersih; Master 2 = 2 babak × 1 menit bersih (istirahat 1 menit antar babak).',
+          '<strong>4–5. Pendamping & Tata Cara:</strong> Maks 2 pendamping bersertifikat pelatih, arahan hanya saat jeda istirahat. Pesilat wajib melakukan 5–10 gerakan jurus perguruan saat masuk gelanggang.',
+          '<strong>6. Aturan, Aba-aba, Sasaran, Larangan, Hukuman & Penilaian:</strong> Aba-aba BERSEDIA, MULAI, BERHENTI/HENTI/TIII. Sasaran sah: Dada, Perut (pusar ke atas), Rusuk kiri/kanan, Punggung. Hukuman: Pembinaan (0), Teguran I (-1), Teguran II (-2), Peringatan I (-5), Peringatan II (-10), Peringatan III (Diskualifikasi). Proses tangkapan menjadi jatuhan maks 5 detik. 6 cara menang: Angka, Teknik, Mutlak, WMP (selisih 30 poin), Undur Diri, Diskualifikasi.'
+        ]
+      },
+      {
+        id: 'pasal12',
+        bab: 'BAB II',
+        title: 'Pasal 12 — Kategori JURUS Remaja, Dewasa, dan Master',
+        content: [
+          '<strong>1. Jurus Tunggal:</strong> Seragam polos + ikat kepala & kain samping 1 motif; Golok 30–40 cm, Toya 150–180 cm (Ø 2,5–3,5 cm); durasi 3\'00" (toleransi ±5" Remaja/Dewasa/Master; ±10" UD/PR). Penalti -0.01 (rincian/urutan/tertinggal/senjata lepas tak sentuh lantai) & -0.50 (waktu &gt;5–10", keluar gelanggang, senjata jatuh ke lantai, pakaian tak sesuai, tahan gerakan &gt;5"). Nilai skala 9.00–10.00 (Median 6 Juri).',
+          '<strong>2. Jurus Tunggal Bebas:</strong> Koreografi 3\'00" dengan maks 5 dari 17 pilihan Senjata Nusantara (tumpul); kostum karakter bebas (tanpa hukuman pakaian) + ikat kepala & kain samping; boleh iringan live atau recording music.',
+          '<strong>3. Jurus Ganda:</strong> 2 Pesilat; durasi 3\'00"; Senjata Wajib (Golok & Toya, tidak boleh kembar) + 1 pilihan Senjata Nusantara tambahan.',
+          '<strong>4. Jurus Regu:</strong> 3 Pesilat; durasi 3\'00"; seragam hitam polos + sabuk putih 10 cm dililit di pinggang (tidak diikat, baju tidak dimasukkan ke celana). Gerakan akhir duduk tegak tangan di atas paha.'
+        ]
+      },
+      {
+        id: 'pasal13_14',
+        bab: 'BAB III',
+        title: 'Pasal 13–14 — Susunan, Kriteria & Tugas Aparat Pertandingan',
+        content: [
+          '<strong>Pasal 13:</strong> Susunan Tenaga Teknis (11 posisi: DT, ADT, DH, KP, PWJ, WJ, WKP, DP, KTI, Manajer Kompetisi, Manajer Sarpras) dan Petugas Teknis (7 posisi: Sekretaris, Pengamat Waktu, Operator IT, Announcer, Petugas Medis, Petugas Lapangan, Petugas Timbang Badan).',
+          '<strong>Pasal 14:</strong> Rincian kriteria, tanggung jawab biaya oleh penyelenggara, serta tugas dan wewenang ke-11 Tenaga Teknis (termasuk batas waktu WKP memutus VAR maks 3 menit dan Dokter Pertandingan memeriksa cedera maks 5 menit).'
+        ]
+      },
+      {
+        id: 'pasal15',
+        bab: 'BAB III',
+        title: 'Pasal 15 — Pengajuan Keberatan (Protes VAR & Banding)',
+        content: [
+          '<strong>Protes Pelatih (VAR):</strong> Tanding mendapat 2× kesempatan protes selama 3 babak (untuk pelanggaran/jatuhan/verifikasi). Jurus mendapat 1 Kartu Protes per penampilan (setelah tampil sebelum pengumuman pemenang, khusus untuk hukuman).',
+          '<strong>Protes Manajer Tk. 1:</strong> Formulir diambil maks 10 menit setelah putusan pemenang, diserahkan maks 20 menit beserta uang protes; keputusan KP + PWJ + WKP maks 2 jam.',
+          '<strong>Banding (Tk. 2):</strong> Formulir diambil ke DT maks 10 menit setelah putusan Tk. 1, diserahkan maks 20 menit + uang banding; diselesaikan DT + Tim Medis/DH + 1 Eksekutif PB IPSI maks 2 jam. Putusan bersifat Final.'
+        ]
+      },
+      {
+        id: 'pasal16_17',
+        bab: 'BAB III',
+        title: 'Pasal 16–17 — Komposisi Wasit Juri & Pakaian Aparat',
+        content: [
+          '<strong>Pasal 16:</strong> Tanding = 1 Wasit + 3 Juri per gelanggang. Jurus = minimal 4 dan maksimal 6 Juri (harus genap). Penugasan diupayakan tidak sedaerah dengan Pesilat.',
+          '<strong>Pasal 17:</strong> DT, DH, WKP, KP mengenakan Jas/Blazer hitam polos, kemeja putih, dasi merah/hitam, celana hitam slim, pantofel hitam (perempuan boleh jilbab hitam polos). PWJ, Wasit, dan Juri memakai seragam IPSI putih, sabuk kuning 10 cm, lambang Wasit Juri di dada kiri; perempuan berhijab memakai kerudung putih tanpa peniti, ikat sabuk disimpul di sisi kiri.'
+        ]
+      },
+      {
+        id: 'pasal18_20',
+        bab: 'BAB IV & V',
+        title: 'Pasal 18–20 — Tingkat Kejuaraan, Kesehatan/Doping & Penutup',
+        content: [
+          '<strong>Pasal 18 (Tingkat Kejuaraan):</strong> Terdiri dari Kejuaraan Nasional, Kejuaraan Wilayah, dan kejuaraan lainnya (Invitasi, Sirkuit, Turnamen Terbuka, Ekshibisi, Single/Multi Event). Kejuaraan di luar PB IPSI yang memakai PPPSN 2026 wajib berkoordinasi dengan PB IPSI.',
+          '<strong>Pasal 19 (Kesehatan & Doping):</strong> Penyelenggaraan pertandingan wajib menggunakan pedoman Kesehatan dan Doping yang diatur tersendiri (positif doping = diskualifikasi).',
+          '<strong>Pasal 20 (Penutup):</strong> Ketentuan lebih lanjut terkait Pedoman Tugas Wasit Juri, Penjelasan Peraturan, dan Pedoman Penyelenggaraan ditetapkan oleh PB IPSI.'
+        ]
+      }
+    ];
+
+    // ==================== STATE ====================
+    const state = {
+      activeTab: 'ringkasan',
+      selectedAgeId: 'all',
+      catTypeFilter: 'all',
+      kelasGroup: 'usia_dini_2',
+      weightFilter: '',
+      violationLevel: 'ringan',
+      arenaType: 'tanding',
+      naskahBab: 'Semua',
+      naskahQuery: '',
+      openPasals: new Set(['surat', 'pasal1', 'pasal2'])
+    };
+
+    // ==================== HELPERS ====================
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function highlightText(html, query) {
+      if (!query) return html;
+      const q = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${q})(?![^<]*>)`, 'gi');
+      return html.replace(regex, '<mark>$1</mark>');
+    }
+
+    // ==================== RENDERING ====================
+    function renderTabs() {
+      $$('.tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === state.activeTab;
+        btn.className = `tab-btn whitespace-nowrap px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 ${
+          isActive ? 'bg-red-700 text-white shadow' : 'text-slate-300 hover:text-white hover:bg-white/10'
+        }`;
+      });
+      $$('.tab-panel').forEach(p => {
+        p.classList.toggle('hidden', p.id !== `panel-${state.activeTab}`);
+      });
+    }
+
+    function renderRingkasan() {
+      // Category type buttons
+      $$('.cattype-btn').forEach(btn => {
+        const active = btn.dataset.cattype === state.catTypeFilter;
+        btn.className = `cattype-btn px-3 py-1.5 rounded-md text-xs font-semibold transition ${
+          active ? 'bg-red-700 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+        }`;
+      });
+
+      // Age pills
+      const pillsHtml = [
+        { id: 'all', name: 'Semua Golongan (8)', ageRange: '' },
+        ...AGE_GROUPS
+      ].map(g => {
+        const active = state.selectedAgeId === g.id;
+        return `<button type="button" data-age="${g.id}" class="age-pill px-3 py-1.5 rounded-full text-xs font-semibold border transition ${
+          active
+            ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+            : 'bg-white text-slate-700 border-slate-200 hover:border-red-400 hover:text-red-700'
+        }">${g.name}${g.ageRange ? ` <span class="opacity-75 font-normal">(${g.ageRange})</span>` : ''}</button>`;
+      }).join('');
+      $('#age-pills').innerHTML = pillsHtml;
+
+      // Cards
+      const filtered = AGE_GROUPS.filter(g => state.selectedAgeId === 'all' || g.id === state.selectedAgeId);
+      const cardsHtml = filtered.map(g => {
+        const showTanding = (state.catTypeFilter === 'all' || state.catTypeFilter === 'tanding');
+        const showJurus = (state.catTypeFilter === 'all' || state.catTypeFilter === 'jurus');
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+            <div class="bg-gradient-to-r from-slate-900 to-slate-800 px-5 py-3.5 flex items-center justify-between gap-2 text-white">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base font-bold">${g.name}</h3>
+                  <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-500 text-slate-950">${g.ageRange}</span>
+                </div>
+                <p class="text-xs text-slate-300 mt-0.5">${g.pasal} • ${g.weighIn}</p>
+              </div>
+            </div>
+            <div class="p-5 space-y-4 flex-1 text-xs">
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-700">
+                <strong class="text-slate-900">Ringkasan Kunci:</strong> ${g.highlight}
+              </div>
+
+              ${showTanding ? (g.tandingInfo ? `
+                <div class="rounded-xl border border-red-200 bg-red-50/40 p-3.5 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="font-bold text-red-900 text-sm">Kategori TANDING</span>
+                    <span class="px-2 py-0.5 rounded bg-red-100 text-red-800 font-semibold">${g.tandingInfo.babak}</span>
+                  </div>
+                  <p class="text-slate-700"><strong>Kelas:</strong> ${g.tandingInfo.kelas}</p>
+                  <p class="text-slate-700"><strong>Batas WMP:</strong> ${g.tandingInfo.wmp}</p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                    <div class="bg-white rounded-lg p-2.5 border border-emerald-200">
+                      <div class="font-semibold text-emerald-800 mb-1">Teknik Diperbolehkan</div>
+                      <ul class="list-disc pl-4 space-y-0.5 text-slate-700">
+                        ${g.tandingInfo.boleh.map(b => `<li>${b}</li>`).join('')}
+                      </ul>
+                    </div>
+                    <div class="bg-white rounded-lg p-2.5 border border-red-200">
+                      <div class="font-semibold text-red-800 mb-1">Teknik Dilarang</div>
+                      <ul class="list-disc pl-4 space-y-0.5 text-slate-700">
+                        ${g.tandingInfo.larang.map(l => `<li>${l}</li>`).join('')}
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              ` : `
+                <div class="rounded-xl border border-slate-200 bg-slate-100 p-3.5 text-slate-600 italic">
+                  <strong>Kategori TANDING:</strong> Tidak dipertandingkan untuk golongan ${g.name}.
+                </div>
+              `) : ''}
+
+              ${showJurus ? `
+                <div class="rounded-xl border border-blue-200 bg-blue-50/40 p-3.5 space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-bold text-blue-900 text-sm">Kategori JURUS</span>
+                    <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">${g.jurusInfo.durasi}</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${g.jurusInfo.nomor.map(n => `<span class="px-2 py-0.5 rounded-md bg-white border border-blue-200 text-blue-900 font-medium">${n}</span>`).join('')}
+                  </div>
+                  <p class="text-slate-700"><strong>Senjata:</strong> ${g.jurusInfo.senjata}</p>
+                  <p class="text-slate-700"><strong>Tahapan:</strong> ${g.jurusInfo.tahapan}</p>
+                </div>
+              ` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+      $('#ringkasan-cards').innerHTML = cardsHtml;
+    }
+
+    function renderKelas() {
+      const groupKeys = [
+        { id: 'usia_dini_2', label: 'Usia Dini 2 (20 Kelas)' },
+        { id: 'pra_remaja', label: 'Pra-Remaja (17 Kelas)' },
+        { id: 'remaja', label: 'Remaja (15 Pa / 13 Pi)' },
+        { id: 'dewasa_master', label: 'Dewasa & Master 1/2 (13 Pa / 11 Pi)' }
+      ];
+      $('#kelas-group-tabs').innerHTML = groupKeys.map(k => {
+        const active = state.kelasGroup === k.id;
+        return `<button type="button" data-kgroup="${k.id}" class="kgroup-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition ${
+          active ? 'bg-red-700 text-white border-red-700 shadow-sm' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+        }">${k.label}</button>`;
+      }).join('');
+
+      const data = WEIGHT_CLASSES[state.kelasGroup];
+      const wVal = parseFloat(state.weightFilter);
+      const hasFilter = !isNaN(wVal) && wVal > 0;
+
+      const rowsHtml = data.rows.map(r => {
+        const [no, putra, kelas, putri, pMin, pMax, piMin, piMax] = r;
+        const matchPutra = hasFilter && wVal >= pMin && wVal <= pMax;
+        const matchPutri = hasFilter && piMin !== null && wVal >= piMin && wVal <= piMax;
+        const rowHighlight = (matchPutra || matchPutri) ? 'bg-amber-100 font-semibold' : '';
+        return `
+          <tr class="${rowHighlight} hover:bg-slate-50 transition">
+            <td class="p-2.5 text-center border-b border-slate-200 text-slate-500">${no}</td>
+            <td class="p-2.5 border-b border-slate-200 ${matchPutra ? 'text-red-800 font-bold' : ''}">${putra}</td>
+            <td class="p-2.5 text-center border-b border-slate-200"><span class="inline-block px-2.5 py-0.5 rounded-full bg-slate-900 text-white font-bold text-xs">${kelas}</span></td>
+            <td class="p-2.5 border-b border-slate-200 ${matchPutri ? 'text-red-800 font-bold' : ''}">${putri}</td>
+          </tr>
+        `;
+      }).join('');
+
+      $('#kelas-table-container').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs text-slate-600">
+          <span><strong>${data.title}</strong> — ${data.summary}</span>
+          ${hasFilter ? `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 font-semibold">Menyoroti kelas untuk berat ${wVal} kg</span>` : ''}
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs uppercase">
+                <th class="p-3 text-center w-12">No</th>
+                <th class="p-3">Putra</th>
+                <th class="p-3 text-center w-24">Kelas</th>
+                <th class="p-3">Putri</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderViolations() {
+      $$('.vlevel-btn').forEach(btn => {
+        const active = btn.dataset.vlevel === state.violationLevel;
+        const colors = {
+          ringan: active ? 'bg-amber-500 text-slate-950' : 'bg-slate-100 text-slate-700 hover:bg-amber-100',
+          sedang: active ? 'bg-orange-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-orange-100',
+          berat: active ? 'bg-red-700 text-white' : 'bg-slate-100 text-slate-700 hover:bg-red-100'
+        };
+        btn.className = `vlevel-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition ${colors[btn.dataset.vlevel]}`;
+      });
+
+      const items = VIOLATIONS[state.violationLevel];
+      const badgeColors = {
+        ringan: 'bg-amber-100 text-amber-900 border-amber-200',
+        sedang: 'bg-orange-100 text-orange-900 border-orange-200',
+        berat: 'bg-red-100 text-red-900 border-red-200'
+      };
+      $('#violation-list').innerHTML = items.map((text, idx) => `
+        <div class="flex items-start gap-2.5 p-3 rounded-xl border ${badgeColors[state.violationLevel]} text-xs">
+          <span class="font-bold shrink-0">${idx + 1}.</span>
+          <span>${text}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderWeaponsAndAparat() {
+      $('#weapons-grid').innerHTML = WEAPONS.map(([name, spec]) => `
+        <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+          <div class="font-bold text-slate-900">${name}</div>
+          <div class="text-slate-600 mt-0.5">${spec}</div>
+        </div>
+      `).join('');
+
+      $('#aparat-grid').innerHTML = APARAT_LIST.map(a => `
+        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <h3 class="font-bold text-slate-900 text-sm">${a.role}</h3>
+              <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-red-100 text-red-800 shrink-0">${a.tag}</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${a.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderArena() {
+      $$('.arena-btn').forEach(btn => {
+        const active = btn.dataset.arena === state.arenaType;
+        btn.className = `arena-btn px-3 py-1.5 rounded-md text-xs font-semibold transition ${
+          active ? 'bg-red-700 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+        }`;
+      });
+
+      const isTanding = state.arenaType === 'tanding';
+      const svg = isTanding ? `
+        <svg viewBox="0 0 420 420" class="w-full max-w-md mx-auto bg-slate-100 rounded-xl border border-slate-200 p-2">
+          <!-- Coach boxes -->
+          <rect x="20" y="60" width="28" height="28" fill="#2563eb" rx="4"/>
+          <text x="34" y="78" fill="white" font-size="11" font-weight="bold" text-anchor="middle">5</text>
+          <rect x="372" y="60" width="28" height="28" fill="#dc2626" rx="4"/>
+          <text x="386" y="78" fill="white" font-size="11" font-weight="bold" text-anchor="middle">6</text>
+          <!-- Camera -->
+          <rect x="20" y="18" width="28" height="22" fill="#0f172a" rx="4"/>
+          <text x="34" y="33" fill="white" font-size="10" text-anchor="middle">11</text>
+          <!-- Juri 2 -->
+          <rect x="190" y="18" width="40" height="24" fill="#0f172a" rx="4"/>
+          <text x="210" y="34" fill="white" font-size="10" font-weight="bold" text-anchor="middle">Juri 2</text>
+          <!-- Matras 10x10 -->
+          <rect x="70" y="60" width="280" height="280" fill="#16a34a" stroke="white" stroke-width="4"/>
+          <!-- Sudut -->
+          <rect x="70" y="60" width="28" height="28" fill="#2563eb"/>
+          <text x="84" y="78" fill="white" font-size="11" font-weight="bold" text-anchor="middle">3</text>
+          <rect x="322" y="60" width="28" height="28" fill="#dc2626"/>
+          <text x="336" y="78" fill="white" font-size="11" font-weight="bold" text-anchor="middle">4</text>
+          <rect x="70" y="312" width="28" height="28" fill="#eab308"/>
+          <text x="84" y="330" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">2</text>
+          <rect x="322" y="312" width="28" height="28" fill="#eab308"/>
+          <text x="336" y="330" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">1</text>
+          <!-- Circle 8m -->
+          <circle cx="210" cy="200" r="112" fill="none" stroke="white" stroke-width="3"/>
+          <text x="210" y="196" fill="white" font-size="13" font-weight="bold" text-anchor="middle">Bidang Tanding Ø 8 m</text>
+          <text x="210" y="214" fill="#dcfce7" font-size="11" text-anchor="middle">Matras 10 m × 10 m (tebal 5 cm)</text>
+          <!-- Juri 1 & 3 -->
+          <rect x="20" y="186" width="40" height="28" fill="#0f172a" rx="4"/>
+          <text x="40" y="204" fill="white" font-size="10" font-weight="bold" text-anchor="middle">Juri 1</text>
+          <rect x="360" y="186" width="40" height="28" fill="#0f172a" rx="4"/>
+          <text x="380" y="204" fill="white" font-size="10" font-weight="bold" text-anchor="middle">Juri 3</text>
+          <!-- Meja Aparat -->
+          <rect x="70" y="362" width="280" height="34" fill="#0f172a" rx="6"/>
+          <text x="210" y="383" fill="white" font-size="11" font-weight="bold" text-anchor="middle">10. Meja Aparatur Pertandingan</text>
+        </svg>
+      ` : `
+        <svg viewBox="0 0 420 420" class="w-full max-w-md mx-auto bg-slate-100 rounded-xl border border-slate-200 p-2">
+          <!-- Juri 1-6 -->
+          ${[1,2,3,4,5,6].map((n, i) => `
+            <rect x="${75 + i*46}" y="18" width="38" height="24" fill="#0f172a" rx="4"/>
+            <text x="${94 + i*46}" y="34" fill="white" font-size="10" font-weight="bold" text-anchor="middle">J${n}</text>
+          `).join('')}
+          <rect x="20" y="18" width="28" height="22" fill="#0f172a" rx="4"/>
+          <text x="34" y="33" fill="white" font-size="10" text-anchor="middle">13</text>
+          <!-- Matras 10x10 -->
+          <rect x="70" y="60" width="280" height="280" fill="#16a34a" stroke="white" stroke-width="4"/>
+          <!-- Sudut Netral atas -->
+          <rect x="70" y="60" width="28" height="28" fill="#eab308"/>
+          <text x="84" y="78" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">3</text>
+          <rect x="322" y="60" width="28" height="28" fill="#eab308"/>
+          <text x="336" y="78" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">4</text>
+          <!-- Sudut Biru & Merah bawah -->
+          <rect x="70" y="312" width="28" height="28" fill="#2563eb"/>
+          <text x="84" y="330" fill="white" font-size="11" font-weight="bold" text-anchor="middle">2</text>
+          <rect x="322" y="312" width="28" height="28" fill="#dc2626"/>
+          <text x="336" y="330" fill="white" font-size="11" font-weight="bold" text-anchor="middle">1</text>
+          <!-- Coach boxes -->
+          <rect x="20" y="312" width="28" height="28" fill="#2563eb" rx="4"/>
+          <text x="34" y="330" fill="white" font-size="11" font-weight="bold" text-anchor="middle">5</text>
+          <rect x="372" y="312" width="28" height="28" fill="#dc2626" rx="4"/>
+          <text x="386" y="330" fill="white" font-size="11" font-weight="bold" text-anchor="middle">6</text>
+          <circle cx="210" cy="200" r="112" fill="none" stroke="white" stroke-width="3"/>
+          <text x="210" y="196" fill="white" font-size="13" font-weight="bold" text-anchor="middle">Gelanggang Jurus 10 × 10 m</text>
+          <text x="210" y="214" fill="#dcfce7" font-size="11" text-anchor="middle">6 Juri di Sisi Depan</text>
+          <!-- Meja Aparat -->
+          <rect x="70" y="362" width="280" height="34" fill="#0f172a" rx="6"/>
+          <text x="210" y="383" fill="white" font-size="11" font-weight="bold" text-anchor="middle">14. Meja Aparatur Pertandingan</text>
+        </svg>
+      `;
+
+      const legend = isTanding ? `
+        <div class="lg:col-span-2 space-y-3 text-xs">
+          <h3 class="font-bold text-slate-900 text-sm">Keterangan Gelanggang Tanding (Pasal 8.1)</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>1 &amp; 2:</strong> Sudut Netral (Kuning)</div>
+            <div class="p-2.5 rounded-lg bg-blue-50 border border-blue-200"><strong>3 &amp; 5:</strong> Sudut Biru &amp; Kotak Pelatih Biru (jarak 1,5 m)</div>
+            <div class="p-2.5 rounded-lg bg-red-50 border border-red-200"><strong>4 &amp; 6:</strong> Sudut Merah &amp; Kotak Pelatih Merah (jarak 1,5 m)</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>7, 8, 9:</strong> Posisi Juri 1, Juri 2, dan Juri 3</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>10 &amp; 11:</strong> Meja Aparatur Pertandingan &amp; Kamera</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>Tim Medis, DT &amp; Meja VAR:</strong> Ditempatkan sesuai situasi gelanggang</div>
+          </div>
+          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+            <strong>24 Perlengkapan Wajib (Pasal 8.3):</strong> Matras 5 cm, Gong &amp; pemukul, Lampu Babak &amp; Hasil, Mikrofon, Stopwatch, Meja/Kursi/Pulpen, Laptop digital scoring, Printer/fotokopi, Kotak Pelatih, Layar &amp; Proyektor, Mesin Timbang, Body Protector, Ember, Keset, Alat Pel, Podium, Timer Hitung Mundur, Tempat Senjata Golok/Toya &amp; Senjata Terperiksa, Meteran, dan Peluit.
+          </div>
+        </div>
+      ` : `
+        <div class="lg:col-span-2 space-y-3 text-xs">
+          <h3 class="font-bold text-slate-900 text-sm">Keterangan Gelanggang Jurus (Pasal 8.2)</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div class="p-2.5 rounded-lg bg-red-50 border border-red-200"><strong>1 &amp; 6:</strong> Sudut Merah &amp; Kotak Pelatih Merah</div>
+            <div class="p-2.5 rounded-lg bg-blue-50 border border-blue-200"><strong>2 &amp; 5:</strong> Sudut Biru &amp; Kotak Pelatih Biru</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>3 &amp; 4:</strong> Sudut Netral (Kuning)</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>7–12:</strong> Juri 1 s/d Juri 6 (minimal 4, maksimal 6 genap)</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>13 &amp; 14:</strong> Kamera &amp; Meja Aparatur Pertandingan</div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>15–17:</strong> Tim Medis, Delegasi Teknik, dan Meja VAR</div>
+          </div>
+        </div>
+      `;
+
+      $('#arena-diagram-container').innerHTML = `<div>${svg}</div>${legend}`;
+    }
+
+    function renderNaskah() {
+      const babs = ['Semua', 'Pengantar', 'Pendahuluan', 'BAB I', 'BAB II', 'BAB III', 'BAB IV & V'];
+      $('#bab-filters').innerHTML = babs.map(b => {
+        const active = state.naskahBab === b;
+        return `<button type="button" data-bab="${b}" class="bab-btn px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+          active ? 'bg-slate-900 text-white border-slate-900' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+        }">${b}</button>`;
+      }).join('');
+
+      const q = state.naskahQuery.trim().toLowerCase();
+      const filtered = NASKAH_SECTIONS.filter(sec => {
+        const babOk = state.naskahBab === 'Semua' || sec.bab === state.naskahBab;
+        if (!babOk) return false;
+        if (!q) return true;
+        const plain = (sec.title + ' ' + sec.content.join(' ')).replace(/<[^>]+>/g, '').toLowerCase();
+        return plain.includes(q);
+      });
+
+      $('#naskah-count').textContent = `Menampilkan ${filtered.length} dari ${NASKAH_SECTIONS.length} bagian peraturan`;
+
+      if (filtered.length === 0) {
+        $('#naskah-accordion').innerHTML = `<div class="p-8 text-center text-sm text-slate-500 bg-slate-50 rounded-xl border border-slate-200">Tidak ditemukan pasal yang cocok dengan kata kunci "<strong>${escapeHtml(state.naskahQuery)}</strong>".</div>`;
+        return;
+      }
+
+      $('#naskah-accordion').innerHTML = filtered.map(sec => {
+        const isOpen = q ? true : state.openPasals.has(sec.id);
+        return `
+          <div class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+            <button type="button" data-pasal="${sec.id}" class="pasal-toggle w-full px-4 py-3.5 text-left flex items-center justify-between gap-3 bg-slate-50 hover:bg-slate-100 transition">
+              <div class="flex items-center gap-2.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-red-100 text-red-800 shrink-0">${sec.bab}</span>
+                <span class="font-bold text-sm text-slate-900">${highlightText(sec.title, q)}</span>
+              </div>
+              <i data-lucide="${isOpen ? 'chevron-up' : 'chevron-down'}" class="w-4 h-4 text-slate-500 shrink-0"></i>
+            </button>
+            ${isOpen ? `
+              <div class="p-4 space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed border-t border-slate-200">
+                ${sec.content.map(p => `<p>${highlightText(p, q)}</p>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function updateCalculator() {
+      const age = parseFloat($('#calc-age').value);
+      const gender = $('#calc-gender').value;
+      const weight = parseFloat($('#calc-weight').value);
+      const out = $('#calc-result');
+
+      if (isNaN(age) || age <= 0) {
+        out.innerHTML = '<p class="text-red-600 font-medium">Masukkan umur yang valid.</p>';
+        return;
+      }
+
+      let group = null;
+      if (age <= 5) group = AGE_GROUPS[0];
+      else if (age <= 8) group = AGE_GROUPS[1];
+      else if (age <= 11) group = AGE_GROUPS[2];
+      else if (age <= 14) group = AGE_GROUPS[3];
+      else if (age <= 17) group = AGE_GROUPS[4];
+      else if (age <= 35) group = AGE_GROUPS[5];
+      else if (age <= 45) group = AGE_GROUPS[6];
+      else group = AGE_GROUPS[7];
+
+      let kelasMatch = '';
+      if (group.id === 'pra_usia_dini') {
+        kelasMatch = 'Golongan ini hanya mempertandingkan <strong>Jurus Tunggal Bebas</strong> (tidak ada Tanding &amp; tidak ada timbang badan).';
+      } else if (group.id === 'usia_dini_1') {
+        kelasMatch = 'Tanding berdasarkan kesamaan tinggi (±3 cm), berat (±1 kg), dan usia (±1 th) tanpa kelas berat badan baku.';
+      } else if (!isNaN(weight) && weight > 0) {
+        const key = (group.id === 'master_1' || group.id === 'master_2') ? 'dewasa_master' : (group.id === 'dewasa' ? 'dewasa_master' : group.id);
+        const table = WEIGHT_CLASSES[key];
+        const found = table.rows.find(r => {
+          const min = gender === 'putra' ? r[4] : r[6];
+          const max = gender === 'putra' ? r[5] : r[7];
+          return min !== null && weight >= min && weight <= max;
+        });
+        if (found) {
+          const label = gender === 'putra' ? found[1] : found[3];
+          kelasMatch = `Untuk berat <strong>${weight} kg (${gender === 'putra' ? 'Putra' : 'Putri'})</strong> → Masuk <strong>Kelas ${found[2]}</strong> (${label}).`;
+        } else {
+          kelasMatch = `Berat ${weight} kg berada di luar rentang kelas baku golongan ${group.name}.`;
+        }
+      } else {
+        kelasMatch = 'Masukkan berat badan untuk melihat kelas Tanding.';
+      }
+
+      out.innerHTML = `
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500 uppercase">Golongan Umur</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-700 text-white">${group.name} (${group.ageRange})</span>
+          </div>
+          <p class="text-slate-800">${kelasMatch}</p>
+          <p class="text-xs text-slate-500 pt-1 border-t border-slate-200">${group.weighIn}</p>
+        </div>
+      `;
+    }
+
+    // ==================== EVENT DELEGATION ====================
+    document.addEventListener('click', (e) => {
+      const tabBtn = e.target.closest('.tab-btn');
+      if (tabBtn) {
+        state.activeTab = tabBtn.dataset.tab;
+        renderTabs();
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+      const catBtn = e.target.closest('.cattype-btn');
+      if (catBtn) {
+        state.catTypeFilter = catBtn.dataset.cattype;
+        renderRingkasan();
+        return;
+      }
+      const ageBtn = e.target.closest('.age-pill');
+      if (ageBtn) {
+        state.selectedAgeId = ageBtn.dataset.age;
+        renderRingkasan();
+        return;
+      }
+      const kBtn = e.target.closest('.kgroup-btn');
+      if (kBtn) {
+        state.kelasGroup = kBtn.dataset.kgroup;
+        renderKelas();
+        return;
+      }
+      const vBtn = e.target.closest('.vlevel-btn');
+      if (vBtn) {
+        state.violationLevel = vBtn.dataset.vlevel;
+        renderViolations();
+        return;
+      }
+      const aBtn = e.target.closest('.arena-btn');
+      if (aBtn) {
+        state.arenaType = aBtn.dataset.arena;
+        renderArena();
+        return;
+      }
+      const babBtn = e.target.closest('.bab-btn');
+      if (babBtn) {
+        state.naskahBab = babBtn.dataset.bab;
+        renderNaskah();
+        return;
+      }
+      const pBtn = e.target.closest('.pasal-toggle');
+      if (pBtn) {
+        const id = pBtn.dataset.pasal;
+        if (state.openPasals.has(id)) state.openPasals.delete(id);
+        else state.openPasals.add(id);
+        renderNaskah();
+        return;
+      }
+    });
+
+    $('#weight-filter-input').addEventListener('input', (e) => {
+      state.weightFilter = e.target.value;
+      renderKelas();
+    });
+
+    $('#naskah-search').addEventListener('input', (e) => {
+      state.naskahQuery = e.target.value;
+      renderNaskah();
+    });
+
+    $('#btn-expand-all').addEventListener('click', () => {
+      NASKAH_SECTIONS.forEach(s => state.openPasals.add(s.id));
+      renderNaskah();
+    });
+
+    $('#btn-collapse-all').addEventListener('click', () => {
+      state.openPasals.clear();
+      renderNaskah();
+    });
+
+    $('#btn-jump-naskah').addEventListener('click', () => {
+      state.activeTab = 'naskah';
+      renderTabs();
+      if (window.lucide) lucide.createIcons();
+    });
+
+    $('#btn-open-calc').addEventListener('click', () => {
+      $('#calc-modal').classList.remove('hidden');
+      updateCalculator();
+    });
+
+    $('#btn-close-calc').addEventListener('click', () => {
+      $('#calc-modal').classList.add('hidden');
+    });
+
+    $('#calc-modal').addEventListener('click', (e) => {
+      if (e.target === $('#calc-modal')) $('#calc-modal').classList.add('hidden');
+    });
+
+    ['calc-age', 'calc-gender', 'calc-weight'].forEach(id => {
+      $(`#${id}`).addEventListener('input', updateCalculator);
+      $(`#${id}`).addEventListener('change', updateCalculator);
+    });
+
+    // ==================== INIT ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTabs();
+      renderRingkasan();
+      renderKelas();
+      renderViolations();
+      renderWeaponsAndAparat();
+      renderArena();
+      renderNaskah();
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
